@@ -1,0 +1,840 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>וובינר ספירל | מקור הכנסה נוסף, לצד החיים שלכם</title>
+<meta name="description" content="וובינר היכרות בזום עם ספירל: ליווי עסקי צמוד ללא עלות, זום שבועי, מפגשי אימון והדרכות. איך המודל עובד ואיך נוצרת הכנסה.">
+<meta property="og:title" content="וובינר ספירל: מקור פרנסה נוסף, בקצב שלכם">
+<meta property="og:description" content="וובינר היכרות בזום, ללא עלות וללא התחייבות. עם זואי לסרי וקובי חיון.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kobycoach.co.il/spiral-webinar/">
+<meta property="og:locale" content="he_IL">
+<meta property="og:image" content="https://static.wixstatic.com/media/67807e_b5aa041362cc4e0883cb12df2b431944~mv2.png/v1/fill/w_900,h_885,al_c,q_85/spiral-founders.png">
+<meta name="theme-color" content="#03144F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2303144F'/%3E%3Cpath d='M16 16c0-2 4-2 4 1s-4 5-7 3-3-8 2-10 11 2 10 8-8 10-14 7' fill='none' stroke='%23FFE550' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#03144F; --navy-deep:#020D36; --yellow:#FFE550; --yellow-soft:#FFF8D1;
+  --white:#fff; --sand:#F4F3F0; --ink:#03144F; --muted:#4A5375; --soft:#C9D0EA;
+  --line:#DEDCD6; --line-dark:rgba(255,229,80,.3); --wrap:1120px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:Rubik,Arial,sans-serif;color:var(--ink);background:var(--white);line-height:1.7;font-size:1.0625rem;overflow-x:hidden}
+img,video{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid #2F5BE0;outline-offset:3px}
+.skip{position:absolute;top:-100px;right:16px;background:var(--yellow);padding:10px 16px;z-index:99}
+.skip:focus{top:8px}
+.wrap{width:100%;max-width:var(--wrap);margin-inline:auto;padding-inline:22px}
+section{padding-block:clamp(48px,6vw,84px)}
+h1,h2,h3{line-height:1.15;font-weight:800;text-wrap:balance}
+h1{font-size:clamp(2.25rem,5vw,3.9rem)}
+h2{font-size:clamp(1.85rem,3.6vw,2.8rem);margin-bottom:18px}
+h3{font-size:1.3rem;font-weight:700;margin-bottom:6px}
+.eyebrow{display:flex;align-items:center;gap:12px;font-weight:500;font-size:.95rem;margin-bottom:18px}
+.eyebrow::before{content:"";width:34px;height:4px;background:var(--yellow);flex:none}
+.lead{font-size:1.18rem;color:var(--muted);max-width:60ch}
+.mark{background:linear-gradient(transparent 62%,var(--yellow) 62% 92%,transparent 92%);box-decoration-break:clone;-webkit-box-decoration-break:clone}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 30px;border:2px solid var(--navy);border-radius:12px;background:var(--yellow);color:var(--navy);font:700 1.08rem Rubik,Arial,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--navy);color:var(--yellow)}
+.btn.line{background:transparent}
+.btn.line:hover{background:var(--navy);color:var(--white)}
+.on-navy .btn{border-color:var(--yellow)}
+.on-navy .btn:hover{background:transparent;color:var(--yellow)}
+
+.player{width:100%;max-width:640px;margin-inline:auto}
+.player video{cursor:pointer;width:100%;aspect-ratio:16/9;background:var(--navy);border-radius:8px;box-shadow:14px 14px 0 var(--yellow)}
+.sound{display:block;margin:26px auto 0;min-height:42px;padding:6px 22px;border:2px solid var(--navy);border-radius:12px;background:var(--white);color:var(--navy);font:700 .95rem Rubik,Arial,sans-serif;cursor:pointer}
+@media (max-width:600px){.sound{width:100%}}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+header .logo{width:104px;height:42px;object-fit:contain}
+header .btn{min-height:44px;padding:6px 20px;font-size:.98rem}
+
+.hero{padding-block:20px 36px}
+.hero .next{display:none}
+.hero .eyebrow{margin-bottom:10px}
+.hero .lead{font-size:1rem;line-height:1.5}
+.hero .lead+.lead{margin-top:8px}
+.hero .sub{font-size:1.2rem;font-weight:700;line-height:1.45;margin-bottom:8px;text-wrap:balance}
+.hero .wrap{row-gap:20px!important}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(30px,4vw,56px);align-items:center}
+.hero h1{margin-bottom:12px;font-size:clamp(2rem,3.3vw,2.7rem)}
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(30px,5vw,70px);align-items:center}
+.founders{position:relative;width:100%;max-width:440px;margin-inline:auto}
+.founders img{width:100%;border-radius:8px;background:var(--sand);box-shadow:-14px 14px 0 var(--yellow)}
+.founders figcaption{margin-top:26px;text-align:center;font-weight:700}
+.next{margin-block:28px;border-block:1px solid var(--line);padding-block:16px;display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center;justify-content:space-between}
+.next small{display:block;color:var(--muted);font-size:.88rem}
+.next strong{font-size:1.2rem}
+.count{display:flex;gap:16px;direction:rtl}
+.count div{text-align:center;min-width:44px}
+.count b{display:block;font-size:1.6rem;line-height:1.1;font-variant-numeric:tabular-nums}
+.count span{font-size:.8rem;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px 18px;align-items:center}
+.note{font-size:.92rem;color:var(--muted)}
+
+.facts{background:var(--yellow);padding-block:34px}
+.facts ul{display:grid;grid-template-columns:repeat(4,1fr);list-style:none}
+.facts li{padding-inline:22px;border-inline-start:1px solid rgba(3,20,79,.28);line-height:1.4}
+.facts li:first-child{border:0;padding-inline-start:0}
+.facts b{display:block;font-size:clamp(1.7rem,3vw,2.4rem);font-weight:800}
+.facts p{margin-top:18px;font-size:.82rem}
+
+.split{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,6vw,90px);align-items:start}
+.rows{list-style:none;border-top:2px solid var(--navy)}
+.rows li{display:grid;grid-template-columns:130px 1fr;gap:18px;padding-block:26px;border-bottom:1px solid var(--line)}
+.rows h3{margin:0}
+.rows p{color:var(--muted)}
+
+.on-navy{background:var(--navy);color:var(--white)}
+.on-navy .lead{color:var(--soft)}
+.agenda{list-style:none;counter-reset:a;margin-block:38px}
+.agenda li{counter-increment:a;display:grid;grid-template-columns:80px 1fr 1.3fr;gap:20px;padding-block:24px;border-top:1px solid var(--line-dark);align-items:baseline}
+.agenda li::before{content:"0" counter(a);color:var(--yellow);font-size:2rem;font-weight:800}
+.agenda h3{margin:0}
+.agenda p{color:var(--soft)}
+
+.wide{width:100%;border-radius:8px;margin-block:36px 0}
+.pillars{display:grid;grid-template-columns:repeat(2,1fr);column-gap:60px;margin-top:44px}
+.pillars div{border-top:4px solid var(--yellow);padding-block:18px 30px}
+.pillars p{color:var(--muted)}
+.caption{font-size:.85rem;color:var(--muted);margin-top:8px}
+
+.sand{background:var(--sand)}
+.film .split{grid-template-columns:1.2fr .8fr;align-items:center}
+.film video{width:100%;max-width:340px;aspect-ratio:9/16;margin-inline:auto;background:var(--navy-deep);border-radius:8px}
+@media (max-width:860px){.film .split{grid-template-columns:1fr}}
+
+.spiral{background:var(--yellow-soft)}
+.spiral .wrap{display:grid;grid-template-columns:220px 1fr;gap:clamp(24px,6vw,80px);align-items:center}
+.spiral svg{width:100%;max-width:220px}
+.spiral blockquote{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:700;line-height:1.35;margin-bottom:16px}
+
+.people{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);margin-top:36px}
+.people article{border-top:2px solid var(--navy);padding-top:24px}
+.people .role{font-weight:500;margin-bottom:12px}
+.people p{color:var(--muted)}
+.people .role{color:var(--navy)}
+
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);margin-top:30px}
+.fit ul{list-style:none}
+.fit li{padding-block:12px;border-bottom:1px solid var(--line);display:flex;gap:12px}
+.fit .yes li::before{content:"✓";font-weight:800}
+.fit .no li::before{content:"✕";font-weight:800;color:#8A8FA3}
+
+.register .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(30px,6vw,80px);align-items:start}
+form{background:var(--white);color:var(--navy);border-radius:12px;padding:clamp(22px,4vw,38px);border-top:8px solid var(--yellow)}
+form.quick{grid-column:1/-1;background:var(--sand);padding:14px 20px 16px;border-top-width:6px}
+.quick fieldset{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-bottom:14px}
+.quick legend{float:right;width:100%;font-size:1.12rem;margin-bottom:10px}
+.q-dates{display:flex;flex-wrap:wrap;gap:10px;clear:both}
+.q-dates label{display:flex;gap:8px;align-items:center;min-height:44px;padding:6px 14px;background:var(--white);border:2px solid #C5C9DA;border-radius:8px;cursor:pointer}
+.q-dates label:has(input:checked){border-color:var(--navy);background:var(--yellow-soft)}
+.q-dates input{width:17px;height:17px;accent-color:var(--navy)}
+.q-fields{display:grid;grid-template-columns:1.2fr 1.35fr 1.1fr auto;gap:12px;align-items:end;margin-bottom:12px}
+.q-fields label.f{font-size:.9rem;margin-bottom:4px}
+.q-fields input{min-height:48px}
+.quick .btn{min-height:48px;padding-inline:30px}
+.quick .consent{margin:0;font-size:.84rem}
+.quick .error{margin:10px 0 0}
+fieldset{border:0;margin-bottom:22px}
+legend,label.f{display:block;font-weight:700;margin-bottom:8px}
+.dates{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.dates label{display:flex;gap:10px;align-items:center;border:1px solid #AEB4CC;border-radius:8px;padding:12px;cursor:pointer;line-height:1.35}
+.dates label:has(input:checked){border:2px solid var(--navy);background:var(--yellow-soft);padding:11px}
+.dates input,.consent input{width:18px;height:18px;accent-color:var(--navy);flex:none}
+.dates small{display:block;color:var(--muted)}
+.field{margin-bottom:18px}
+input[type=text],input[type=tel],input[type=email],select{width:100%;min-height:50px;border:1px solid #AEB4CC;border-radius:8px;padding:10px 14px;font:inherit;color:inherit;background:var(--white)}
+input[type=tel],input[type=email]{direction:ltr;text-align:right}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+form input.hp{position:absolute;width:1px;height:1px;min-height:0;padding:0;border:0;opacity:0;clip-path:inset(50%);pointer-events:none}
+.btn:disabled{opacity:.6;cursor:wait}
+.facts .flogo{width:170px;mix-blend-mode:multiply;margin-bottom:22px}
+.consent{display:flex;gap:10px;align-items:flex-start;font-size:.9rem;margin-bottom:20px;line-height:1.5}
+.consent input{margin-top:3px}
+form .btn,.on-navy form .btn{width:100%;border-color:var(--navy)}
+.on-navy form .btn:hover{background:var(--navy);color:var(--yellow)}
+.error{color:#A4161A;font-weight:500;margin-bottom:12px}
+.done{margin-top:16px;background:var(--yellow-soft);padding:16px;border-radius:8px}
+.register .contact{margin-top:28px;color:var(--soft)}
+.register .contact a{color:var(--yellow);font-weight:700}
+
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:2px solid var(--navy)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;padding-block:20px;font-weight:700;font-size:1.1rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.5rem;line-height:1}
+details[open] summary::after{content:"−"}
+details p{padding-bottom:22px;color:var(--muted)}
+details p a{color:var(--navy)}
+
+.final{background:var(--yellow);text-align:center}
+.final h2{max-width:20ch;margin-inline:auto}
+.final p{margin-bottom:26px}
+.final .btn{background:var(--navy);color:var(--white)}
+.final .btn:hover{background:var(--white);color:var(--navy)}
+
+footer{background:var(--navy-deep);color:var(--soft);padding-block:44px 40px;font-size:.88rem}
+footer p{max-width:80ch;margin-bottom:12px}
+footer nav{display:flex;flex-wrap:wrap;gap:20px}
+
+.wa{position:fixed;left:18px;bottom:18px;z-index:30;width:56px;height:56px;border-radius:50%;background:#128C4A;display:grid;place-items:center;box-shadow:0 4px 14px rgba(3,20,79,.25)}
+.wa svg{width:30px;height:30px;fill:#fff}
+.sticky{display:none}
+[hidden]{display:none!important}
+
+.offer{display:grid;grid-template-columns:1.4fr .6fr;gap:clamp(24px,5vw,70px);align-items:end}
+.price{border:1px solid var(--line-dark);border-top:6px solid var(--yellow);padding:22px 24px}
+.price b{display:block;color:var(--yellow);font-size:clamp(3.6rem,8vw,6rem);line-height:1;font-weight:800;margin-bottom:10px;text-align:start}
+.price span{display:block;line-height:1.45}
+.ledger{list-style:none;margin-block:48px 24px}
+.ledger li{display:grid;grid-template-columns:.8fr 1.6fr;gap:20px;padding-block:22px;border-top:1px solid var(--line-dark);align-items:baseline}
+.ledger h3{margin:0;color:var(--yellow);font-size:1.4rem}
+.ledger p{color:var(--soft)}
+.fine{font-size:.9rem;color:var(--soft);margin-bottom:26px;max-width:75ch}
+.pillars.compact div{padding-block:14px 18px}
+.family .ticks li{border-color:#C9C6BC}
+.family .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,6vw,80px);align-items:center}
+.ticks{list-style:none;margin-block:24px 30px}
+.ticks li{padding-block:12px;border-bottom:1px solid var(--line);display:flex;gap:12px}
+.ticks li::before{content:"✓";font-weight:800}
+.vimeo{position:relative;aspect-ratio:1;background:var(--white);border-radius:8px;overflow:hidden}
+.vimeo iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.family figure{width:100%;max-width:500px;margin-inline:auto}
+.family figcaption{margin-top:10px;font-weight:700;text-align:center}
+.path{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:42px}
+.path li{border-top:4px solid var(--navy);padding-block:20px 8px;padding-inline-end:30px}
+.path span{display:inline-block;background:var(--yellow);padding:2px 12px;font-weight:700;font-size:.9rem;margin-bottom:12px}
+.path p{font-size:1.2rem;font-weight:700;line-height:1.45}
+
+@media (max-width:860px){
+  .offer,.family .wrap,.path{grid-template-columns:1fr}
+  .ledger li{grid-template-columns:1fr;gap:4px}
+  .path li{padding-inline-end:0;margin-bottom:18px}
+  .hero .wrap,.about,.split,.register .wrap,.people,.fit{grid-template-columns:1fr}
+      .facts ul{grid-template-columns:1fr 1fr;row-gap:22px}
+  .facts li:nth-child(odd){border:0;padding-inline-start:0}
+  .agenda li{grid-template-columns:56px 1fr;gap:4px 14px}
+  .agenda p{grid-column:2}
+  .agenda li::before{font-size:1.5rem}
+  .spiral .wrap{grid-template-columns:1fr}
+  .spiral svg{max-width:130px}
+}
+@media (max-width:980px){
+  .q-fields{grid-template-columns:1fr 1fr}
+  .q-fields .btn{grid-column:1/-1}
+}
+@media (max-width:860px){
+  .quick{order:1}
+  .hero .player{order:2}
+}
+@media (max-width:600px){
+  .q-fields{grid-template-columns:1fr}
+  .q-dates{display:grid;grid-template-columns:1fr 1fr;width:100%}
+  .q-dates label{padding:6px 10px;font-size:.95rem}
+  form.quick{padding:16px 14px}
+  body{padding-bottom:78px}
+  .two{grid-template-columns:1fr}
+  header .wrap{height:60px}
+  .hero{padding-block:22px 48px}
+  .hero h1{font-size:2rem;margin-bottom:14px}
+  .hero .eyebrow{font-size:.85rem;margin-bottom:12px}
+  .hero .lead{font-size:1.02rem;line-height:1.6}
+  .hero .next{margin-block:16px;padding-block:10px}
+  .count{display:none}
+  .rows li{grid-template-columns:1fr;gap:6px}
+  .pillars{grid-template-columns:1fr}
+  .dates{grid-template-columns:1fr}
+  .actions .btn{width:100%}
+  header .btn{display:none}
+  header .wrap{justify-content:center}
+  .sticky{display:flex;position:fixed;inset-inline:0;bottom:0;z-index:25;background:var(--white);border-top:1px solid var(--line);padding:10px 14px;gap:10px}
+  .sticky .btn{flex:1;min-height:50px}
+  .wa{display:none}
+  .sticky .wa-s{flex:none;width:54px;border-radius:12px;background:#128C4A;display:grid;place-items:center}
+  .wa-s svg{width:28px;height:28px;fill:#fff}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+@media (max-width:600px){
+  body{font-size:1rem;line-height:1.6}
+  section{padding-block:34px}
+  h2{font-size:1.6rem;margin-bottom:10px}
+  h3{font-size:1.12rem}
+  .lead{font-size:1rem}
+  .eyebrow{margin-bottom:10px}
+  .agenda{margin-block:18px}
+  .agenda li{padding-block:12px;grid-template-columns:40px 1fr}
+  .agenda li::before{font-size:1.2rem}
+  .agenda p{grid-column:2;font-size:.92rem;line-height:1.5}
+  .ledger{margin-block:18px}
+  .ledger li{padding-block:11px;gap:2px}
+  .ledger h3{font-size:1.1rem}
+  .ledger p{font-size:.92rem;line-height:1.5}
+  .price{padding:14px 18px}
+  .price b{font-size:3rem;margin-bottom:4px}
+  .ticks{margin-block:12px 18px}
+  .ticks li{padding-block:8px}
+  .family .wrap,.split,.about,.fit,.people,.register .wrap,.spiral .wrap{gap:18px}
+  .rows li{padding-block:12px;gap:2px}
+  .path{margin-top:18px}
+  .path li{padding-block:12px 0;margin-bottom:8px;border-top-width:2px}
+  .path span{margin-bottom:4px}
+  .path p{font-size:1.02rem}
+  .pillars.compact{grid-template-columns:1fr 1fr;column-gap:14px;margin-top:16px}
+  .pillars.compact p{font-size:.86rem;line-height:1.45}
+  .spiral svg{display:none}
+  .spiral blockquote{font-size:1.2rem}
+  .founders{max-width:300px}
+  .people{margin-top:18px}
+  .people article{padding-top:14px}
+  .fit{margin-top:14px}
+  .fit li{padding-block:7px}
+  summary{padding-block:13px;font-size:1rem}
+  .facts{padding-block:22px}
+  .facts .flogo{width:120px;margin-bottom:12px}
+  .quick fieldset{margin-bottom:8px}
+  .quick legend{font-size:1rem;margin-bottom:6px}
+  .q-dates{gap:6px}
+  .q-dates label{min-height:40px}
+  .q-fields{gap:8px;margin-bottom:8px}
+  .q-fields label.f{font-size:.82rem;margin-bottom:2px}
+  .q-fields input,.q-fields .btn,.quick .btn{min-height:44px}
+  .quick .consent{font-size:.78rem;line-height:1.4}
+  form.quick{padding:12px}
+}
+</style>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.2-.4.7-1.300.1-.2 0-.3 0-.4l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.300 3 3 0 0 0-.9 2.200c0 1.300.9 2.500 1.100 2.700.100.200 1.900 2.900 4.500 4 1.700.700 2.300.8 3.100.6.500-.1 1.5-.6 1.700-1.200.2-.6.2-1.100.1-1.200l-.5-.2z"/></symbol>
+</svg>
+
+<a class="skip" href="#main">דילוג לתוכן</a>
+
+<header>
+  <div class="wrap">
+    <img class="logo" src="https://static.wixstatic.com/media/67807e_d88011c6a5ad4a5b8391f97931c7d1ee~mv2.jpg" alt="ספירל" width="104" height="42">
+    <a class="btn" href="#register">להרשמה לוובינר</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">וובינר היכרות בזום · ללא עלות וללא התחייבות</p>
+      <h1>איך היו נראים החיים שלכם אילו לא הייתם <span class="mark">תלויים רק במשכורת?</span></h1>
+      <p class="sub">בואו לשמוע איך לבנות מקור הכנסה משלכם, בלי לעזוב את מה שאתם עושים היום.</p>
+      <p class="lead">אנחנו מציעים לכם דרך עם שיטה מסודרת, מוצר מבוקש, הדרכות, מפגשי אימון, זום שבועי וקהילה תומכת.</p>
+      <p class="lead">ספירל היא הבית ליזמות ולצמיחה אישית של זואי לסרי וקובי חיון, על התשתית העסקית של Forever.</p>
+      <div class="next" id="nextBox">
+        <p><small>המפגש הקרוב</small><strong id="nextLabel">יום חמישי, 10.12 בשעה 20:00</strong></p>
+        <div class="count" id="count" aria-hidden="true">
+          <div><b id="cd">0</b><span>ימים</span></div>
+          <div><b id="ch">0</b><span>שעות</span></div>
+          <div><b id="cm">0</b><span>דקות</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="player">
+    <video id="intro" muted loop playsinline preload="none" poster="assets/intro-cover.jpg" width="1280" height="720" aria-label="סרטון פתיחה: הרעיון של ספירל. מקור הכנסה אחד אינו מספיק; ספירל היא מרחב להתפתחות אישית, עסקית ויזמות, עם ליווי צמוד וקהילה תומכת, על התשתית של Forever.">
+      <source src="assets/intro.mp4" type="video/mp4">
+    </video>
+    <button type="button" id="sound" class="sound">▶ לצפייה עם מוזיקה</button>
+  </div>
+    <form id="q-regForm" class="quick" novalidate aria-label="הרשמה מהירה לוובינר">
+      <fieldset>
+        <legend>הרשמה לוובינר: בוחרים מועד ונרשמים</legend>
+        <div class="q-dates">
+          <div id="q-dates" style="display:contents"></div>
+          <label><input type="radio" name="q-date" value="אבקש לתאם תאריך אחר"><span>תאריך אחר</span></label>
+        </div>
+        <noscript><p>להרשמה כתבו לנו בוואטסאפ: <a href="https://wa.me/972524443503">052-444-3503</a></p></noscript>
+      </fieldset>
+      <div class="q-fields">
+        <div class="wide-f"><label class="f" for="q-name">שם ומשפחה</label><input type="text" id="q-name" autocomplete="name" required></div>
+        <div><label class="f" for="q-email">דואר אלקטרוני</label><input type="email" id="q-email" autocomplete="email" inputmode="email" required></div>
+        <div><label class="f" for="q-phone">טלפון נייד</label><input type="tel" id="q-phone" autocomplete="tel" inputmode="tel" required></div>
+        <button class="btn" type="submit" id="q-send">להרשמה</button>
+      </div>
+      <input type="text" id="q-hp" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="consent"><input type="checkbox" id="q-consent" required><span>מאשר/ת ליצור איתי קשר. הפרטים נשלחים אלינו דרך FormSubmit ונשמרים במערכת ניהול הלקוחות שלנו. <a href="https://www.spiral-team.space/privacy-policy" target="_blank" rel="noopener">פרטיות</a></span></label>
+      <p class="error" id="q-error" role="alert" hidden></p>
+      <div class="done" id="q-done" role="status" hidden>
+        <p><strong>תודה, ההרשמה נשלחה.</strong> <span id="q-nextText"></span></p>
+        <p>לא עברתם אוטומטית? <a id="q-nextLink"><strong>לחצו כאן</strong></a></p>
+        <p id="q-calRow">כדי לא לפספס: <a id="q-calLink" target="_blank" rel="noopener"><strong>הוסיפו את המועד ליומן Google</strong></a></p>
+      </div>
+      <div class="done" id="q-fail" role="alert" hidden>
+        <p>השליחה לא הצליחה. אפשר לשלוח את אותם פרטים בוואטסאפ: <a id="q-failLink" target="_blank" rel="noopener"><strong>לחצו כאן</strong></a></p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="facts" aria-label="עובדות על Forever">
+  <div class="wrap">
+    <img class="flogo" src="assets/forever-logo.webp" alt="Forever Israel" width="300" height="84">
+    <ul>
+      <li><b><bdi>1978</bdi></b>השנה שבה הוקמה Forever Living Products</li>
+      <li><b><bdi dir="ltr">140+</bdi></b>מדינות שבהן החברה פועלת</li>
+      <li><b>30 שנה</b>של פעילות Forever בישראל</li>
+      <li><b>ללא</b>התחייבויות, ללא דמי זיכיון</li>
+    </ul>
+    <p>המקור: <a href="https://flpil.co.il/business-opportunity/?agent=85255" target="_blank" rel="noopener">עמוד ההזדמנות העסקית של Forever Israel</a></p>
+  </div>
+</section>
+
+<section class="on-navy">
+  <div class="wrap">
+    <p class="eyebrow">מה יקרה בוובינר</p>
+    <h2>תצאו עם תמונה ברורה, ותחליטו בעצמכם</h2>
+    <p class="lead">בלי סיסמאות. מסבירים את המודל, את העבודה שהוא דורש ואת מה שאנחנו נותנים לצידו.</p>
+    <ol class="agenda">
+      <li><h3>למה מקור הכנסה אחד כבר לא מספיק</h3><p>מה קורה כשכל הביטחון הכלכלי נשען על משכורת או על שעות העבודה שלכם.</p></li>
+      <li><h3>איך עובד המודל העסקי?</h3><p>נכיר את מודל השיווק הישיר, נבין איך Forever מספקת את התשתית והמוצרים.</p></li>
+      <li><h3>מאיפה מגיעה ההכנסה</h3><p>רווח ממכירה ללקוחות, ובהמשך בניית צוות. מה זה דורש בפועל.</p></li>
+      <li><h3>מה מקבלים בספירל</h3><p>ההכשרה, הליווי, הכלים והקהילה.</p></li>
+      <li><h3>כל השאלות על השולחן</h3><p>ניתן תשובות על כל מה שחשוב לדעת כדי להתחיל.</p></li>
+    </ol>
+    <a class="btn" href="#register">אני רוצה להשתתף</a>
+  </div>
+</section>
+
+<section class="on-navy" id="support">
+  <div class="wrap">
+    <div class="offer">
+      <div>
+        <p class="eyebrow">הלב של ספירל</p>
+        <h2>ליווי עסקי צמוד, בדרך להצלחה שלכם</h2>
+        <p class="lead">רבים מתחילים עם מוטיבציה ורצון להצליח, אבל לא תמיד יודעים מה לעשות, איך להתקדם ומה הצעד הבא. בדיוק בשביל זה הקמנו את ספירל: מסגרת עסקית תומכת עם שיטה ברורה, הדרכה, אימון וליווי לאורך הדרך. כדי שתדעו מה לעשות, איך להתקדם ושתמיד יהיה לכם עם מי להתייעץ.</p>
+      </div>
+      <p class="price"><b><bdi dir="ltr">₪0</bdi></b><span>ההכשרה והליווי של ספירל ניתנים לחברי הצוות ללא עלות</span></p>
+    </div>
+    <ul class="ledger">
+      <li><h3>זום שבועי</h3><p>מפגש קבוע של הצוות: לומדים נושא, משתפים מה עבד ומה לא, ויוצאים עם משימות לשבוע הקרוב.</p></li>
+      <li><h3>מפגשי אימון</h3><p>אימון עסקי ואישי: מגדירים יעד, מפרקים אותו לצעדים, מזהים הרגלים וחסמים ומתקנים בזמן.</p></li>
+      <li><h3>הדרכות מקצועיות</h3><p>היכרות עם המוצרים, הבנת המודל העסקי, שיחות מכירה, טיפול בהתנגדויות ובניית צוות.</p></li>
+      <li><h3>שיווק דיגיטלי ונטוורקינג</h3><p>איך יוצרים תוכן, איך פותחים שיחה, ואיך בונים קשרים בוואטסאפ וברשתות.</p></li>
+      <li><h3>שיטת עבודה ומעקב</h3><p>שיטת התחנות של ספירל וניהול לקוחות ב-CRM: לכל לקוח יש צעד הבא ברור, ושום שיחה לא נופלת בין הכיסאות.</p></li>
+      <li><h3>התפתחות אישית</h3><p>חזון, ביטחון עצמי, מנהיגות וניהול זמן. עסק צומח כשהאדם שמוביל אותו צומח.</p></li>
+      <li><h3>זמינות בין המפגשים</h3><p>שאלה לפני שיחה חשובה לא צריכה לחכות לשבוע הבא. הקבוצה והמלווים בוואטסאפ.</p></li>
+    </ul>
+    <a class="btn" href="#register">אני רוצה לשמוע על הליווי</a>
+  </div>
+</section>
+
+<section class="family sand">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">משפחה של הצלחה</p>
+      <h2>בספירל מצליחים ביחד</h2>
+      <p class="lead">קהילה של אנשים שמפרגנים, משתפים ידע, מתייעצים ודוחפים זה את זה קדימה. חלקם כבר מנהלים עסקים, חלקם בתחילת הדרך, ורבים התחילו כשכירים בלי שום ניסיון.</p>
+      <ul class="ticks">
+        <li>לא מתחילים מדף חלק: לומדים ממי שכבר עשה</li>
+        <li>יש מי שחוגג איתכם הצלחה, ויש מי שמרים אתכם כשקשה</li>
+        <li>כל אחד מתקדם בקצב שלו, ואף אחד לא נשאר לבד</li>
+      </ul>
+      <a class="btn" href="#register">להצטרף לוובינר</a>
+    </div>
+    <figure>
+      <div class="vimeo"><iframe src="https://player.vimeo.com/video/1209422291?badge=0&amp;autopause=0&amp;dnt=1" title="חברי ספירל מספרים" loading="lazy" allow="fullscreen; picture-in-picture; encrypted-media" allowfullscreen></iframe></div>
+      <figcaption>חברי ספירל מספרים</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">למי הוובינר</p>
+      <h2>רוצים לחיות טוב יותר ולהרוויח יותר?</h2>
+      <p class="lead">לא כולם צריכים את אותו עסק. כל אחד בוחר את היקף הפעילות לפי המטרה, הזמן והמאמץ שהוא מוכן להשקיע.</p>
+    </div>
+    <ul class="rows">
+      <li><h3>שכירים</h3><p>רוצים תוספת למשכורת, בלי לוותר על הביטחון של העבודה הקיימת. מתחילים בהיקף חלקי, בשעות שנוחות לכם.</p></li>
+      <li><h3>עצמאים</h3><p>כשאתם לא עובדים, ההכנסה נעצרת. כאן אפשר להוסיף פעילות שמשתלבת עם העסק הקיים ועם הלקוחות שכבר מכירים אתכם.</p></li>
+      <li><h3>יזמים</h3><p>רוצים לבנות נכס עסקי: לקוחות חוזרים וצוות שגדל, שיכולים להפוך עם הזמן להכנסה מתמשכת.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sand">
+  <div class="wrap">
+    <p class="eyebrow">הדרך</p>
+    <h2>90 הימים הראשונים - מסלול ההמראה של ספירל</h2>
+    <p class="lead">בונים יסודות ביחד צעד אחרי צעד.</p>
+    <ol class="path">
+      <li><span>חודש ראשון</span><p>מכירים את המוצרים, לומדים את שיטת העבודה והמודל העסקי.</p></li>
+      <li><span>חודש שני</span><p>בונים מעגל לקוחות.</p></li>
+      <li><span>חודש שלישי</span><p>הופכים את העסק למערכת. בונים שגרת פעולות.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">התשתית שמאחוריכם</p>
+    <h2>את המוצרים והתשתית נותנת Forever.<br>ואת הדרך עושים עם ספירל.</h2>
+    <p class="lead">לא צריך לפתח מוצר, להקים ייצור או לבנות לוגיסטיקה.</p>
+    <div class="pillars compact">
+      <div><h3>מלאי, אריזה ומשלוחים</h3><p>המלאי נמצא במחסני Forever ישראל, והאריזה, ההפצה ושירות הלקוחות באחריות החברה.</p></div>
+      <div><h3>אתר חנות משלכם</h3><p>אתר ייעודי ומעוצב למכירת המוצרים, עם תמיכה תפעולית.</p></div>
+      <div><h3>חומרי שיווק ולמידה</h3><p>ספריית פוסטים ופליירים, אתר הדרכות, ערוץ יוטיוב וקורסים מקצועיים.</p></div>
+      <div><h3>אחריות ללקוחות</h3><p>לקוח שאינו שבע רצון לחלוטין זכאי להחזר כספי בתוך 30 יום, לפי מדיניות החברה.</p></div>
+    </div>
+    <p class="caption">לפי <a href="https://flpil.co.il/business-opportunity/?agent=85255" target="_blank" rel="noopener">עמוד ההזדמנות העסקית של Forever Israel</a>. התנאים המחייבים הם אלה של החברה.</p>
+  </div>
+</section>
+
+<section class="spiral">
+  <div class="wrap">
+    <svg viewBox="0 0 400 400" fill="none" aria-hidden="true">
+      <path d="M200 200c0-14 22-14 22 4 0 26-42 30-48 0-8-40 40-62 72-40 44 30 24 102-34 106-72 6-112-66-80-126 38-70 150-70 184 4 40 88-30 188-128 180C74 318 22 216 62 122" stroke="#03144F" stroke-width="12" stroke-linecap="round"/>
+    </svg>
+    <div>
+      <p class="eyebrow">למה קוראים לזה ספירל</p>
+      <blockquote>לפעמים נדמה שחזרנו לאותה נקודה. בפועל, אנחנו כבר לא אותם אנשים.</blockquote>
+      <p>ספירל היא תנועה מעגלית שעולה כלפי מעלה. כל סיבוב מוסיף ניסיון, מודעות וכלים. גם הקצב, גם ההתלבטויות וגם הצעדים הקטנים הם חלק מאותה צמיחה.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="about">
+      <div>
+        <p class="eyebrow">מי ילווה אתכם</p>
+        <h2>זואי וקובי</h2>
+        <p class="lead">גם אנחנו מכירים את המרוץ היומיומי: עובדים, ולא מרגישים שהעתיד הכלכלי באמת בידיים שלנו. הקמנו עסקים, חווינו הצלחות והתמודדנו עם אתגרים, ולמדנו שרצון לבדו לא מספיק. צריך מודל, כלים ואנשים לצעוד איתם.</p>
+      </div>
+      <figure class="founders">
+      <img src="https://static.wixstatic.com/media/67807e_b5aa041362cc4e0883cb12df2b431944~mv2.png/v1/fill/w_900,h_885,al_c,q_85,enc_auto/spiral-founders.png" alt="זואי לסרי וקובי חיון מחזיקים שלטים עם הכיתוב Spiral26" width="900" height="885" loading="lazy">
+      <figcaption>זואי לסרי וקובי חיון</figcaption>
+    </figure>
+    </div>
+    <div class="people">
+      <article>
+        <h3>זואי לסרי</h3>
+        <p class="role">יזמית אינטרנט ונוודת דיגיטלית</p>
+        <p>לפני שני עשורים יצאה עם שלושת ילדיה למסע סביב העולם. בדרך נולד מיזם תיירות שפרנס את המשפחה ואפשר לה לטייל בעשרות מדינות, ומתוכו הבלוג <a href="https://www.fly.tooty.co.il/" target="_blank" rel="noopener">תותי, חו״ל עם ילדים</a>. היום היא מחפשת להנגיש חופש כזה גם למי שאין לו קהל גדול או ידע דיגיטלי.</p>
+      </article>
+      <article>
+        <h3>קובי חיון</h3>
+        <p class="role">מאמן אישי ועסקי, מרצה ויזם</p>
+        <p>״אני לא כאן כדי ללמד אותך רק לשווק, למכור או לתזמן פוסטים. אני כאן כדי להזכיר לך למה בכלל פתחת את העסק הזה, וללוות אותך בדרך להיות הגרסה הכי טובה שלך.״</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sand">
+  <div class="wrap">
+    <p class="eyebrow">בכנות</p>
+    <h2>זה לא מתאים לכל אחד</h2>
+    <div class="fit">
+      <div class="yes">
+        <h3>כדאי לכם להגיע אם</h3>
+        <ul>
+          <li>אתם מוכנים ללמוד, לפעול ולהתמיד</li>
+          <li>אתם רוצים לבנות בהדרגה, לצד מה שכבר יש</li>
+          <li>חשוב לכם להיות חלק מקהילה שצומחת</li>
+        </ul>
+      </div>
+      <div class="no">
+        <h3>כנראה שלא, אם</h3>
+        <ul>
+          <li>אתם מחפשים כסף מהיר בלי עבודה</li>
+          <li>אתם מצפים להכנסה מובטחת</li>
+          <li>אין לכם כרגע אפילו כמה שעות פנויות בשבוע</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="on-navy register" id="register">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">הרשמה</p>
+      <h2>בוחרים מועד ושומרים מקום</h2>
+      <p class="lead">הוובינר בזום, ללא עלות וללא התחייבות.</p>
+      <p class="contact">יש שאלה לפני שנרשמים? כתבו לנו בוואטסאפ:<br><a href="https://wa.me/972524443503?text=%D7%A9%D7%9C%D7%95%D7%9D%2C%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%A9%D7%90%D7%9C%D7%94%20%D7%A2%D7%9C%20%D7%95%D7%95%D7%91%D7%99%D7%A0%D7%A8%20%D7%A1%D7%A4%D7%99%D7%A8%D7%9C" target="_blank" rel="noopener"><bdi dir="ltr">052-444-3503</bdi></a></p>
+    </div>
+    <form id="regForm" novalidate>
+      <fieldset id="dateSet">
+        <legend>באיזה מועד תשתתפו?</legend>
+        <div class="dates">
+          <div id="dates" style="display:contents"></div>
+          <label><input type="radio" name="date" value="אבקש לתאם תאריך אחר"><span><strong>אבקש לתאם תאריך אחר</strong><small>ניצור איתכם קשר לתיאום</small></span></label>
+        </div>
+        <noscript><p>מועדים: 10.12 ו-17.12 בשעה 20:00, 21.12 בשעה 10:30. להרשמה כתבו לנו בוואטסאפ: <a href="https://wa.me/972524443503">052-444-3503</a></p></noscript>
+      </fieldset>
+      <div class="two">
+        <div class="field">
+          <label class="f" for="first">שם פרטי</label>
+          <input type="text" id="first" autocomplete="given-name" required>
+        </div>
+        <div class="field">
+          <label class="f" for="last">שם משפחה</label>
+          <input type="text" id="last" autocomplete="family-name" required>
+        </div>
+      </div>
+      <div class="field">
+        <label class="f" for="email">דואר אלקטרוני</label>
+        <input type="email" id="email" autocomplete="email" inputmode="email" required>
+      </div>
+      <div class="field">
+        <label class="f" for="phone">טלפון נייד</label>
+        <input type="tel" id="phone" autocomplete="tel" inputmode="tel" required>
+      </div>
+      <input type="text" id="hp" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="consent"><input type="checkbox" id="consent" required><span>אני מאשר/ת לזואי ולקובי ליצור איתי קשר בנוגע לוובינר ולספירל. הפרטים נשלחים אלינו במייל באמצעות שירות הטפסים FormSubmit ונשמרים במערכת ניהול הלקוחות שלנו. <a href="https://www.spiral-team.space/privacy-policy" target="_blank" rel="noopener">תנאי שימוש ופרטיות</a></span></label>
+      <p class="error" id="error" role="alert" hidden></p>
+      <button class="btn" type="submit" id="send">שליחת הרשמה</button>
+      <div class="done" id="done" role="status" hidden>
+        <p><strong>תודה, ההרשמה נשלחה.</strong> <span id="nextText"></span></p>
+        <p>לא עברתם אוטומטית? <a id="nextLink"><strong>לחצו כאן</strong></a></p>
+        <p id="calRow">כדי לא לפספס: <a id="calLink" target="_blank" rel="noopener"><strong>הוסיפו את המועד ליומן Google</strong></a></p>
+      </div>
+      <div class="done" id="fail" role="alert" hidden>
+        <p>השליחה לא הצליחה. אפשר לשלוח את אותם פרטים בוואטסאפ: <a id="failLink" target="_blank" rel="noopener"><strong>לחצו כאן</strong></a></p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">שאלות נפוצות</p>
+      <h2>מה שרוצים לדעת לפני</h2>
+    </div>
+    <div>
+      <details>
+        <summary>כמה עולה להצטרף?</summary>
+        <p>הוובינר ללא עלות, וגם ההכשרה והליווי של ספירל (זום שבועי, מפגשי אימון והדרכות) אינם בתשלום. ההצטרפות ל-Forever כרוכה ברכישת ערכת ״הצעד הראשון״ בעלות של 2,030 ₪ כולל מע״מ, ואין דמי זיכיון. לפי Forever Israel, מי שמפסיק יכול לקבל גם החזר מלא על מוצרים שרכש ולא מכר בשנה האחרונה. את התנאים המעודכנים בדקו <a href="https://flpil.co.il/business-opportunity/?agent=85255" target="_blank" rel="noopener">בעמוד הרשמי</a> ושאלו אותנו בוובינר.</p>
+      </details>
+      <details>
+        <summary>מה כולל הליווי, וכמה הוא עולה?</summary>
+        <p>זום שבועי, מפגשי אימון, הדרכות מקצועיות, שיווק דיגיטלי ונטוורקינג, שיטת עבודה ומעקב, התפתחות אישית וזמינות בין המפגשים. ההכשרה והליווי של ספירל אינם בתשלום. ההצטרפות ל-Forever כרוכה ברכישת ערכת ״הצעד הראשון״.</p>
+      </details>
+      <details>
+        <summary>אין לי ניסיון בעסקים או במכירות. זה מתאים?</summary>
+        <p>כן. מתחילים מהבסיס. יזמות היא מיומנות נרכשת, ואפשר ללמוד אותה עם הכשרה מעשית, כלים וליווי.</p>
+      </details>
+      <details>
+        <summary>כבר יש לי עסק. מה זה נותן לי?</summary>
+        <p>אפשרות להציע ערך נוסף ללקוחות ולתשתית שכבר יש לכם, כלים וליווי עסקי שתוכלו להפעיל גם בעסק הקיים, וקהילה למי שרגיל לעבוד לבד.</p>
+      </details>
+      <details>
+        <summary>אפשר להתחיל לצד העבודה?</summary>
+        <p>כן. אפשר להתחיל בהדרגה, במקביל לעבודה הקיימת, ולהרחיב בהתאם למטרות ולזמן שלכם.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <h2>מפגש היכרות אחד יכול לפתוח לכם אפשרות חדשה</h2>
+    <p>ואם תגלו שזה לא בשבילכם, גם זו תשובה טובה.</p>
+    <a class="btn" href="#register">להרשמה לוובינר</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <nav aria-label="קישורים">
+      <a href="https://www.spiral-team.space/?ref=KOBYHAYON" target="_blank" rel="noopener">אתר ספירל</a>
+      <a href="https://www.spiral-team.space/privacy-policy" target="_blank" rel="noopener">תנאי שימוש</a>
+      <a href="https://www.spiral-team.space/accessibility-statement" target="_blank" rel="noopener">הצהרת נגישות</a>
+    </nav>
+  </div>
+</footer>
+
+<a class="wa" href="https://wa.me/972524443503" target="_blank" rel="noopener" aria-label="וואטסאפ לספירל"><svg><use href="#i-wa"/></svg></a>
+<div class="sticky">
+  <a class="btn" href="#register">להרשמה לוובינר</a>
+  <a class="wa-s" href="https://wa.me/972524443503" target="_blank" rel="noopener" aria-label="וואטסאפ לספירל"><svg width="28" height="28"><use href="#i-wa"/></svg></a>
+</div>
+
+<script>
+/* ===== הגדרות: כאן משנים מועדים, מספר וואטסאפ ומייל =====
+   כל מועד בפורמט שנה-חודש-יום ואחריו שעה. +02:00 = שעון ישראל בחורף. */
+const WHATSAPP = "972524443503";
+/* לכאן נשלחות ההרשמות (דרך FormSubmit) */
+const FORM_URL = "https://formsubmit.co/ajax/koby@kobycoach.co.il";
+const SESSIONS = [
+  "2026-12-10T20:00:00+02:00",
+  "2026-12-17T20:00:00+02:00",
+  "2026-12-21T10:30:00+02:00"
+];
+/* קליטת ליד בבמבי: ממשק "וובינר ספירל" במרכז הממשקים (המזהים גלויים גם בקוד ההטמעה של במבי) */
+const BMBY = { url: "https://bmby.com/shared/AddLead/index.php", intId: "3787", projectId: "10410", representative: "58570" };
+function sendToBmby(first, last, email, phone, note) {
+  const fd = new FormData();
+  const fields = {
+    "FieldData[Fname]": first, "FieldData[Lname]": last,
+    "FieldData[Phone_Mobile]": phone, "FieldData[Email]": email, "FieldData[Remark]": note,
+    "FieldData[handleReLid]": "1", "FieldData[representative]": BMBY.representative,
+    intId: BMBY.intId, projectId: BMBY.projectId, action: "sendform"
+  };
+  Object.entries(fields).forEach(([k, v]) => fd.append(k, v));
+  /* no-cors: במבי לא מאפשר לקרוא את התשובה, ולכן שולחים בלי לחכות לה. keepalive שומר על השליחה גם במעבר לדף אחר */
+  fetch(BMBY.url, { method: "POST", mode: "no-cors", keepalive: true, body: fd }).catch(() => {});
+}
+
+/* לאן מעבירים את הנרשם אחרי שההרשמה נשלחה, לפי תאריך המועד */
+const EVENT_LINKS = {
+  "2026-12-10": "https://bizlive.co.il/event/90580",
+  "2026-12-17": "https://bizlive.co.il/event/90581",
+  "2026-12-21": "https://bizlive.co.il/event/90582"
+};
+
+const $ = id => document.getElementById(id);
+const tz = { timeZone: "Asia/Jerusalem" };
+const part = (d, o) => new Intl.DateTimeFormat("he-IL", { ...tz, ...o }).format(d);
+const label = d => ({
+  day: part(d, { weekday: "long" }),
+  date: part(d, { day: "numeric" }) + "." + part(d, { month: "numeric" }),
+  time: part(d, { hour: "2-digit", minute: "2-digit", hour12: false })
+});
+
+/* מציגים רק מועדים שעוד לא התחילו */
+const upcoming = SESSIONS.map(s => new Date(s)).filter(d => d > Date.now()).sort((a, b) => a - b);
+
+if (upcoming.length) {
+  $("q-dates").innerHTML = upcoming.map((d, i) => {
+    const l = label(d), full = `${l.day} ${l.date} בשעה ${l.time}`;
+    return `<label><input type="radio" name="q-date" value="${full}" data-start="${d.toISOString()}" ${i ? "" : "checked"}>
+      <span><strong>${l.date}</strong> · ${l.time}</span></label>`;
+  }).join("");
+  $("dates").innerHTML = upcoming.map((d, i) => {
+    const l = label(d), full = `${l.day} ${l.date} בשעה ${l.time}`;
+    return `<label><input type="radio" name="date" value="${full}" data-start="${d.toISOString()}" ${i ? "" : "checked"}>
+      <span><strong>${l.date} · ${l.time}</strong><small>${l.day}</small></span></label>`;
+  }).join("");
+  const n = label(upcoming[0]);
+  $("nextLabel").textContent = `${n.day}, ${n.date} בשעה ${n.time}`;
+  const tick = () => {
+    const ms = Math.max(0, upcoming[0] - Date.now());
+    $("cd").textContent = Math.floor(ms / 864e5);
+    $("ch").textContent = Math.floor(ms / 36e5) % 24;
+    $("cm").textContent = Math.floor(ms / 6e4) % 60;
+  };
+  tick(); setInterval(tick, 30000);
+} else {
+  $("nextLabel").textContent = "מועדים חדשים יפורסמו בקרוב";
+  $("count").hidden = true;
+  $("dates").innerHTML = "<p>המועדים הנוכחיים הסתיימו.</p>";
+  document.querySelector('input[name="date"]').checked = true;
+  document.querySelector('input[name="q-date"]').checked = true;
+}
+
+/* סרטון פתיחה: מתנגן בלי קול כשהוא על המסך, ועם מוזיקה בלחיצה */
+const intro = $("intro"), sound = $("sound");
+const calm = matchMedia("(prefers-reduced-motion: reduce)").matches || navigator.connection?.saveData;
+let withSound = false;
+new IntersectionObserver(([en]) => {
+  if (!en.isIntersecting) intro.pause();
+  else if (!calm && !withSound) intro.play().catch(() => {});
+}, { threshold: .4 }).observe(intro);
+intro.addEventListener("click", () => { if (!withSound) sound.click(); });
+sound.addEventListener("click", () => {
+  withSound = true;
+  intro.muted = false; intro.loop = false; intro.controls = true; intro.currentTime = 0;
+  intro.play();
+  sound.hidden = true;
+});
+
+/* "" = הטופס המלא בתחתית, "q-" = הטופס הרוחבי בראש העמוד */
+["", "q-"].forEach(p => $(p + "regForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  /* בטופס העליון יש שדה שם אחד, שמתפצל לפרטי ולמשפחה */
+  const quick = p === "q-";
+  const [first = "", ...rest] = quick ? $("q-name").value.trim().split(/\s+/) : [$("first").value.trim()];
+  const last = quick ? rest.join(" ") : $("last").value.trim();
+  const email = $(p + "email").value.trim();
+  const phone = $(p + "phone").value.replace(/[^\d+]/g, "");
+  const chosen = document.querySelector(`input[name="${p}date"]:checked`);
+  const err = $(p + "error");
+  let msg = "", field = null;
+  if (!chosen) { msg = "נא לבחור מועד."; field = document.querySelector(`input[name="${p}date"]`); }
+  else if (first.length < 2) { msg = quick ? "נא למלא שם ומשפחה." : "נא למלא שם פרטי."; field = $(quick ? "q-name" : "first"); }
+  else if (last.length < 2) { msg = "נא למלא גם שם משפחה."; field = $(quick ? "q-name" : "last"); }
+  else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { msg = "נא למלא כתובת דואר אלקטרוני תקינה."; field = $(p + "email"); }
+  else if (!/^(\+?972|0)5\d{8}$/.test(phone)) { msg = "נא למלא מספר נייד ישראלי תקין."; field = $(p + "phone"); }
+  else if (!$(p + "consent").checked) { msg = "כדי להירשם יש לאשר יצירת קשר."; field = $(p + "consent"); }
+  err.hidden = !msg; err.textContent = msg;
+  if (msg) { field.focus(); return; }
+
+  /* מקור ההגעה: למשל קישור שמסתיים ב-?src=linkedin יופיע במייל */
+  const src = (new URLSearchParams(location.search).get("src") || "").replace(/[^\w\u0590-\u05FF-]/g, "").slice(0, 30);
+  const details = {
+    "מועד": chosen.value,
+    "שם פרטי": first,
+    "שם משפחה": last,
+    "דואר אלקטרוני": email,
+    "נייד": phone,
+    "מקור": src || "ישיר"
+  };
+
+  const send = $(p + "send"), sendText = send.textContent;
+  send.disabled = true; send.textContent = "שולחים...";
+  $(p + "done").hidden = $(p + "fail").hidden = true;
+  /* לבמבי שולחים בנפרד מהמייל, כך שתקלה באחד לא תעצור את השני. שדה המלכודת חוסם בוטים */
+  if (!$(p + "hp").value) sendToBmby(first, last, email, phone, "וובינר ספירל, מועד שנבחר: " + chosen.value + (src ? ". מקור: " + src : ""));
+
+  try {
+    const res = await fetch(FORM_URL, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify({ ...details, email, _subject: "הרשמה לוובינר ספירל: " + first + " " + last, _template: "table", _captcha: "false", _honey: $(p + "hp").value })
+    });
+    const data = await res.json();
+    if (!res.ok || String(data.success) !== "true") throw new Error(data.message);
+
+    /* קישור להוספה ליומן. משך משוער של שעה, לצורך חסימת הזמן בלבד */
+    $(p + "calRow").hidden = !chosen.dataset.start;
+    if (chosen.dataset.start) {
+      const start = new Date(chosen.dataset.start), end = new Date(+start + 36e5);
+      const f = d => d.toISOString().replace(/[-:]|\.\d{3}/g, "");
+      $(p + "calLink").href = "https://calendar.google.com/calendar/render?" + new URLSearchParams({
+        action: "TEMPLATE", text: "וובינר ספירל", dates: f(start) + "/" + f(end),
+        details: "קישור הזום יישלח אליכם. לשאלות: 052-444-3503"
+      });
+    }
+    $(p + "done").hidden = false;
+    $(p + "regForm").reset();
+
+    /* מועד מוגדר: מעבר לדף האירוע. "תאריך אחר": מעבר לוואטסאפ להשארת הודעה */
+    const eventUrl = chosen.dataset.start
+      ? EVENT_LINKS[chosen.dataset.start.slice(0, 10)]
+      : `https://wa.me/${WHATSAPP}?text=${encodeURIComponent("שלום, נרשמתי בדף של ספירל ואבקש לתאם תאריך אחר לוובינר.\nשם: " + first + " " + last + "\nנייד: " + phone)}`;
+    if (eventUrl) {
+      $(p + "nextText").textContent = chosen.dataset.start ? "מעבירים אתכם לדף האירוע להשלמת ההרשמה." : "מעבירים אתכם לוואטסאפ להשארת הודעה.";
+      $(p + "nextLink").href = eventUrl;
+      setTimeout(() => location.assign(eventUrl), 1500);
+    }
+  } catch {
+    const text = "שלום, אני רוצה להירשם לוובינר ספירל\n" + Object.entries(details).map(([k, v]) => k + ": " + v).join("\n");
+    $(p + "failLink").href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
+    $(p + "fail").hidden = false;
+  } finally {
+    send.disabled = false; send.textContent = sendText;
+  }
+}));
+</script>
+</body>
+</html>
