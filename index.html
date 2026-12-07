@@ -18,6 +18,11 @@
 .dec-link span{color:var(--sun)}
 .dec-link:hover{background:var(--navy)}
 .dec-link:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.masa-link,.masa-link:hover{background:#fff;color:var(--navy-deep);border:2px solid var(--sun)}
+.masa-link:hover{background:#FFF7E8}
+.dec-link+.masa-link{margin-top:-20px}
+@media (max-width:600px){.dec-link.masa-link{flex-direction:column;gap:8px;padding-inline:14px;text-wrap:balance}.masa-link span{display:none}}
+.masa-link b{flex:none;padding:2px 12px;border-radius:6px;background:var(--sun);color:var(--navy-deep);font-size:.95rem}
 </style>
 </head>
 <body id="top">
@@ -115,6 +120,7 @@
 <section class="hero">
   <div class="wrap">
     <a class="dec-link" href="december-2026/">להרצאות חודש דצמבר 2026 <span aria-hidden="true">←</span></a>
+    <a class="dec-link masa-link" href="masa-haneshama/"><b>חדש</b> הרצאה לחוגי בית וארגונים - מסעה של נשמה: לגלות את הייעוד בחיים <span aria-hidden="true">←</span></a>
     <div class="hero-grid">
       <div>
         <div class="eyebrow">סדנאות · אימון · ליווי</div>
