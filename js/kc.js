@@ -1,7 +1,7 @@
 /* קוד משותף לכל עמודי האתר: מדידה וכפתור ווטסאפ צף */
 (function () {
-  // מדידה: להדביק כאן את מזהה Google Analytics (נראה כמו G-XXXXXXXXXX). כל עוד ריק, לא נטען שום דבר.
-  var GA_ID = '';
+  // מדידה: מזהה Google Analytics. אם מוחקים אותו, לא נטען שום דבר.
+  var GA_ID = 'G-G3H8T77PK9';
 
   var me = document.currentScript;
   var mode = (me && me.getAttribute('data-wa')) || '';
@@ -20,7 +20,7 @@
     document.addEventListener('click', function (e) {
       var a = e.target.closest && e.target.closest('a[href]');
       if (!a) return;
-      var h = a.href, name = /wa\.me|whatsapp\.com/.test(h) ? 'contact_whatsapp' : /^tel:/.test(h) ? 'contact_phone' : /^mailto:/.test(h) ? 'contact_email' : /cardcom/.test(h) ? 'begin_checkout' : /calendly\.com/.test(h) ? 'book_call' : '';
+      var h = a.href, name = /wa\.me|whatsapp\.com/.test(h) ? 'click_whatsapp' : /^tel:/.test(h) ? 'click_phone' : /^mailto:/.test(h) ? 'click_email' : /cardcom/.test(h) ? 'click_payment_link' : /calendly\.com/.test(h) ? 'click_calendar' : '';
       if (name) gtag('event', name, { page_path: location.pathname, link_text: (a.textContent || '').trim().slice(0, 80) });
     }, true);
     document.addEventListener('submit', function () { gtag('event', 'generate_lead', { page_path: location.pathname }); }, true);
