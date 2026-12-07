@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מסעה של נשמה | הרצאה לחוגי בית עם קובי חיון</title>
+<meta name="description" content="ערב בבית שלכם על ייעוד ומשמעות: הרצאה של כשעתיים על מסע הנשמה, על פי חכמת הקבלה, ל־8 עד 25 משתתפים באזור המרכז.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="מסעה של נשמה | הרצאה לחוגי בית">
+<meta property="og:description" content="למצוא את הייעוד, לדייק אותו ולחיות חיים מלאי משמעות. ערב בבית שלכם.">
+<meta property="og:url" content="https://kobycoach.co.il/masa-haneshama/">
+<meta property="og:image" content="https://kobycoach.co.il/masa-haneshama/media/share.jpg">
+<meta name="theme-color" content="#071630">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23071630'/%3E%3Cpath d='M6 15L16 7l10 8' fill='none' stroke='%23c6a25b' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='21' r='4' fill='%23c6a25b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B2140; --navy-deep:#071630; --gold:#C6A25B; --gold-text:#7E5F1C;
+  --white:#fff; --warm:#F6F3EC; --ink:#0B1B33; --muted:#586275; --soft:#C9D3E3;
+  --line:#E4DFD2; --line-dark:rgba(198,162,91,.35);
+  --serif:'Frank Ruhl Libre','David Libre',Georgia,serif;
+  --sans:'Assistant','Heebo',system-ui,sans-serif;
+  --gutter:clamp(20px,5vw,64px); --r:3px;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-size:18px;line-height:1.65;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+img,video,svg{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:var(--gutter)}
+.skip{position:absolute;inset-inline-start:12px;top:-80px;background:var(--gold);color:var(--navy);padding:10px 16px;z-index:100;font-weight:700}
+.skip:focus{top:12px}
+:focus-visible{outline:3px solid var(--gold-text);outline-offset:3px}
+.dark :focus-visible,.hero :focus-visible,.final :focus-visible,.top :focus-visible,.sticky :focus-visible{outline-color:var(--gold)}
+h1,h2,h3{font-family:var(--serif);font-weight:700;line-height:1.14;text-wrap:balance}
+h2{font-size:clamp(1.9rem,4.2vw,3.1rem)}
+h3{font-size:1.35rem;line-height:1.3}
+p{text-wrap:pretty}
+bdi{white-space:nowrap}
+section{padding-block:clamp(64px,9vw,128px)}
+.dark{background:var(--navy-deep);color:var(--white)}
+.warm{background:var(--warm)}
+.eyebrow{display:flex;align-items:center;gap:12px;font-size:.92rem;font-weight:700;letter-spacing:.04em;color:var(--gold-text);margin-bottom:18px}
+.eyebrow::before{content:"";width:32px;height:1px;background:currentColor;flex:none}
+.dark .eyebrow,.hero .eyebrow{color:var(--gold)}
+.lead{font-size:clamp(1.08rem,1.6vw,1.25rem);color:var(--muted);max-width:56ch}
+.dark .lead{color:var(--soft)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:14px 30px;border-radius:var(--r);font:700 1.1rem/1.2 var(--sans);text-decoration:none;border:1px solid var(--gold);background:var(--gold);color:var(--navy);transition:background .2s,border-color .2s}
+.btn:hover{background:var(--white);border-color:var(--white)}
+.warm .btn:hover{background:var(--navy);border-color:var(--navy);color:var(--white)}
+.btn svg{width:22px;height:22px;flex:none}
+.actions{display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin-top:28px}
+.call{font-weight:600;text-underline-offset:5px;padding-block:10px}
+.hint{font-size:.95rem;color:var(--soft)}
+.host{display:flex;align-items:center;gap:14px;margin-top:20px;padding-top:18px;border-top:1px solid var(--line-dark);font-size:.98rem;color:var(--soft)}
+.host img{width:60px;height:60px;object-fit:cover;border-radius:var(--r);flex:none}
+
+.top{background:var(--navy-deep);border-bottom:1px solid var(--line-dark);color:var(--white)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:62px}
+.brand{font-family:var(--serif);font-weight:700;font-size:1.2rem}
+.top a{font-weight:600;color:var(--gold);text-decoration:none;padding-block:10px}
+
+.hero{background:var(--navy);color:var(--white);padding-block:clamp(32px,6vw,88px)}
+.hero .wrap{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(2.7rem,5.4vw,4.4rem);font-weight:900;line-height:1.02}
+.hero .sub{font-family:var(--serif);font-weight:500;font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.35;color:var(--gold);margin-top:18px;text-wrap:balance}
+.hero .what{margin-top:18px;color:var(--soft);max-width:44ch}
+.frame{position:relative}
+.frame::before{content:"";position:absolute;inset:-12px 12px 12px -12px;border:1px solid var(--line-dark);pointer-events:none}
+.vid video{position:relative;width:100%;aspect-ratio:16/9;background:#000;border-radius:var(--r)}
+.vfail{margin-top:14px;font-size:.95rem}
+.vid figcaption{margin-top:22px;font-size:.92rem;color:var(--soft)}
+
+.facts{display:grid;grid-template-columns:repeat(4,1fr);background:var(--navy-deep);color:var(--white)}
+.factbar{background:var(--navy-deep);border-block:1px solid var(--line-dark)}
+.facts div{padding:22px 0;padding-inline-start:24px;border-inline-start:1px solid var(--line-dark)}
+.facts div:first-child{padding-inline-start:0;border:0}
+.facts dt{font-size:.88rem;font-weight:700;color:var(--gold)}
+.facts dd{font-family:var(--serif);font-weight:700;font-size:1.35rem;line-height:1.3}
+
+.split{display:grid;grid-template-columns:5fr 6fr;gap:clamp(32px,7vw,100px);align-items:start}
+.asks{border-top:1px solid var(--line)}
+.asks p{font-family:var(--serif);font-weight:700;font-size:clamp(1.5rem,3vw,2.2rem);line-height:1.3;padding-block:22px;border-bottom:1px solid var(--line)}
+
+.purpose{margin-top:clamp(32px,5vw,56px);border-top:1px solid var(--ink)}
+.purpose>div{display:grid;grid-template-columns:5fr 6fr;gap:10px clamp(32px,7vw,100px);padding-block:30px;border-bottom:1px solid var(--line)}
+.purpose h3{font-size:clamp(1.6rem,3.2vw,2.4rem);line-height:1.2;color:var(--gold-text)}
+.purpose p{color:var(--ink);max-width:56ch}
+.ledger{margin-top:clamp(36px,5vw,60px);border-top:1px solid var(--line-dark);list-style:none;padding:0}
+.ledger li{display:grid;grid-template-columns:80px 1fr 1.4fr;gap:8px 24px;align-items:baseline;padding-block:26px;border-bottom:1px solid var(--line-dark)}
+.ledger .n{font-family:var(--serif);font-size:2.2rem;color:var(--gold);line-height:1}
+.ledger p{color:var(--soft)}
+
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.5vw,32px);margin-top:clamp(32px,5vw,56px)}
+.gal figure{margin:0}
+.gal img{width:100%;aspect-ratio:16/9;object-fit:contain;background:var(--navy-deep);border:1px solid var(--line);border-radius:var(--r)}
+.gal figcaption{font-size:.95rem;color:var(--muted);margin-top:8px}
+
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(32px,5vw,56px);border-top:1px solid var(--ink)}
+.steps li{padding-block:24px;padding-inline-end:28px}
+.steps li+li{padding-inline-start:28px;border-inline-start:1px solid var(--line)}
+.steps b{display:block;font-family:var(--serif);font-size:2.6rem;font-weight:500;color:var(--gold-text);line-height:1;margin-bottom:14px}
+.steps p{color:var(--muted);margin-top:8px}
+
+details{border-bottom:1px solid var(--line)}
+.faq{border-top:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;align-items:center;padding-block:20px;font-family:var(--serif);font-weight:700;font-size:1.22rem;line-height:1.35}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-family:var(--sans);font-weight:400;font-size:1.7rem;color:var(--gold-text);flex:none}
+details[open] summary::after{content:"−"}
+details p{padding-bottom:22px;color:var(--muted);max-width:60ch}
+
+.about{display:grid;grid-template-columns:4fr 7fr;gap:clamp(32px,7vw,96px);align-items:center}
+.photo{position:relative;margin-inline-end:14px;margin-bottom:14px;isolation:isolate}
+.photo::after{content:"";position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--gold);z-index:-1}
+.photo img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:var(--r)}
+.about .lead{margin-top:22px}
+
+.final{background:var(--navy);color:var(--white);text-align:center}
+.final svg{width:min(340px,80%);margin:0 auto 28px}
+.final .lead{margin:18px auto 0;color:var(--soft)}
+.final .actions{align-items:center}
+.num{margin-top:18px;font-size:1.05rem;color:var(--soft)}
+
+footer{background:var(--navy-deep);color:var(--soft);padding-block:28px;font-size:.92rem;border-top:1px solid var(--line-dark)}
+
+.sticky{display:none}
+
+@media (max-width:900px){
+  body{font-size:17px}
+  .hero .wrap,.split,.about,.purpose>div{grid-template-columns:1fr}
+  .facts{grid-template-columns:1fr 1fr}
+  .facts div{padding-block:16px}
+  .facts div:nth-child(3){padding-inline-start:0;border-inline-start:0}
+  .facts div:nth-child(n+3){border-top:1px solid var(--line-dark)}
+  .ledger li{grid-template-columns:52px 1fr}
+  .ledger p{grid-column:2}
+  .ledger .n{font-size:1.7rem}
+  .gal{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .steps li,.steps li+li{padding-inline:0;border-inline-start:0;border-bottom:1px solid var(--line)}
+  .photo{max-width:300px}
+  .actions{align-items:stretch;text-align:center}
+  html{scroll-padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+  .sticky{display:flex;gap:8px;position:fixed;inset-inline:0;bottom:0;z-index:60;background:var(--navy-deep);border-top:1px solid var(--line-dark);padding:10px 14px calc(10px + env(safe-area-inset-bottom));transition:transform .25s}
+  .sticky.off{transform:translateY(110%);visibility:hidden}
+  .sticky .btn{min-height:50px}
+  .sticky .wa{flex:1;padding-inline:10px;font-size:1rem;white-space:nowrap}
+  .sticky .tel{background:transparent;color:var(--gold);padding-inline:14px;font-size:1rem}
+  .sticky .wa svg{width:19px;height:19px}
+  footer{padding-bottom:96px}
+}
+@media (max-width:340px){.sticky .wa svg{display:none}.sticky .wa{font-size:.92rem}}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#contact">מעבר ליצירת קשר</a>
+
+<svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="chat" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <span class="brand">קובי חיון</span>
+    <a href="tel:+972524443503" data-track="call_click" data-place="header"><bdi dir="ltr">052-4443503</bdi></a>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">הרצאה לחוגי בית · אזור המרכז</p>
+      <h1>מסעה של נשמה</h1>
+      <p class="sub">למצוא את הייעוד, לדייק אותו ולחיות חיים מלאי משמעות</p>
+      <p class="what">ערב בבית שלכם ועם האנשים שלכם: הרצאה של כשעתיים על מסע הנשמה, על פי חכמת הקבלה, לקבוצה של <bdi dir="ltr">8–25</bdi> איש. בשפה פשוטה, מתאים גם לחילונים ולמסורתיים.</p>
+      <div class="actions">
+        <a id="heroBtn" class="btn wa" href="https://wa.me/972524443503?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A7%D7%95%D7%91%D7%99%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%D7%A9%D7%9C%20%22%D7%9E%D7%A1%D7%A2%D7%94%20%D7%A9%D7%9C%20%D7%A0%D7%A9%D7%9E%D7%94%22%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%93%D7%95%D7%A7%20%D7%A2%D7%A8%D7%91%20%D7%9C%D7%97%D7%95%D7%92%20%D7%91%D7%99%D7%AA.%0A%D7%A2%D7%99%D7%A8%3A%20%0A%D7%9B%D7%9E%D7%94%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%20%D7%91%D7%A2%D7%A8%D7%9A%3A%20%0A%D7%9E%D7%95%D7%A2%D7%93%20%D7%A9%D7%A0%D7%95%D7%97%20%D7%9C%D7%A0%D7%95%3A%20" target="_blank" rel="noopener" data-track="whatsapp_click" data-place="hero"><svg aria-hidden="true"><use href="#chat"/></svg>לבדיקת תאריך בוואטסאפ</a>
+        <p class="hint">ההודעה כבר כתובה. משלימים עיר, מספר אנשים ומועד, ושולחים. המחיר נמסר בשיחה, לפני שמתחייבים לתאריך.</p>
+        <a class="call" href="tel:+972524443503" data-track="call_click" data-place="hero">או בשיחת טלפון: <bdi dir="ltr">052-4443503</bdi></a>
+      </div>
+      <p class="host"><img src="img/koby.jpg" alt="" width="60" height="60"><span>את ההרצאה מעביר קובי חיון: מרצה, מאמן אישי ומתקשר קבלי.</span></p>
+    </div>
+    <figure class="vid">
+      <div class="frame">
+      <video id="vid" controls playsinline preload="none" poster="media/poster.jpg" aria-label="הסרטון מסע הנשמה">
+        <source src="media/masa.mp4" type="video/mp4">
+        הדפדפן אינו תומך בניגון וידאו.
+      </video>
+      </div>
+      <p class="vfail" id="vfail" hidden>הסרטון לא נטען. <a href="media/masa.mp4">נסו לפתוח אותו כאן</a>.</p>
+      <figcaption>"מסע הנשמה": הסרטון המלא, כשבע דקות. כדאי להפעיל עם קול.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="factbar">
+  <dl class="wrap facts">
+    <div><dt>משך</dt><dd>כשעתיים</dd></div>
+    <div><dt>משתתפים</dt><dd><bdi dir="ltr">8–25</bdi></dd></div>
+    <div><dt>איפה</dt><dd>אצלכם, במרכז</dd></div>
+    <div><dt>ידע מוקדם</dt><dd>לא צריך</dd></div>
+  </dl>
+</div>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">על מה מדברים</p>
+      <h2>יש שאלות שאנחנו שואלים רק בשקט</h2>
+      <p class="lead" style="margin-top:24px">בערב הזה הן עולות בסלון, בין אנשים שמכירים. עוברים יחד על המסע של הנשמה, מבריאת העולם ועד בוא המשיח, ומחברים אותו לשאלה האישית ביותר: מה הייעוד שלי, ואיך נראים חיים שיש בהם משמעות. ויש זמן לשאלות ולשיחה.</p>
+    </div>
+    <div class="asks">
+      <p>למה באתי לעולם?</p>
+      <p>מה באתי לתקן?</p>
+      <p>איך אזהה את הייעוד שלי?</p>
+      <p>ואיך אדע שזה מדויק לי?</p>
+      <p>ומה קורה לנשמה אחר כך?</p>
+    </div>
+  </div>
+</section>
+
+<section class="warm">
+  <div class="wrap">
+    <p class="eyebrow">לב הערב</p>
+    <h2>מ"למה באתי" אל חיים עם משמעות</h2>
+    <p class="lead" style="margin-top:18px">אפשר להיות עסוקים, אפילו מצליחים, ועדיין להרגיש שמשהו לא מדויק. על פי חכמת הקבלה לכל נשמה יש תיקון וייעוד משלה, ולכן השאלה הזאת שווה ערב שלם.</p>
+    <div class="purpose">
+      <div><h3>למצוא את הייעוד</h3><p>מה הנשמה שלי באה לתקן, ומה היא באה לתת? מדברים על הקשר בין התיקון האישי לבין הייעוד, ואיך מתחילים לזהות אותו בחיים עצמם.</p></div>
+      <div><h3>לדייק אותו</h3><p>בתוך כל אדם פועלות נפש בהמית ונפש אלוקית, והבחירה ביניהן היא זירת התיקון. כאן מתחדד ההבדל בין מה שאנחנו רגילים לעשות לבין מה שבאנו לעשות.</p></div>
+      <div><h3>לחיות חיים מלאי משמעות</h3><p>משמעות לא מחכה לרגע גדול. כל מצווה, תפילה ומעשה טוב מבררים ניצוצות, כך שגם מה שעושים ביום רגיל יכול להיות חלק מהתיקון.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <p class="eyebrow">מסלול הערב</p>
+    <h2>שש תחנות במסע של נשמה</h2>
+    <ol class="ledger">
+      <li><span class="n" aria-hidden="true">01</span><h3>ארבעה עולמות</h3><p>אצילות, בריאה, יצירה ועשייה: איך בנויה המציאות, ומה מקומנו בתוכה.</p></li>
+      <li><span class="n" aria-hidden="true">02</span><h3>מבנה הנשמות</h3><p>מאין הנשמה מגיעה, ואיך היא מחוברת למקור השפע.</p></li>
+      <li><span class="n" aria-hidden="true">03</span><h3>חמש רמות הנשמה</h3><p>נפש, רוח, נשמה, חיה ויחידה, והדרך שבה הן פועלות בחיינו.</p></li>
+      <li><span class="n" aria-hidden="true">04</span><h3>הסכם נשמה</h3><p>מה הנשמה באה לתקן, איך מזהים את הייעוד האישי ואיך מדייקים אותו.</p></li>
+      <li><span class="n" aria-hidden="true">05</span><h3>הירידה לעולם העשייה</h3><p>הגוף, החומר והזמן: למה הנשמה יורדת, מה אפשר להשיג רק כאן, ואיך זה נותן משמעות ליום רגיל.</p></li>
+      <li><span class="n" aria-hidden="true">06</span><h3>אחרי החיים</h3><p>דין וחשבון, מירוק, גן עדן וגלגול, והמסע שממשיך אל בוא המשיח.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <p class="eyebrow">מתוך המצגת</p>
+    <h2>ככה זה נראה על המסך</h2>
+    <p class="lead" style="margin-top:18px">ההרצאה מלווה במצגת חזותית, שמסבירה בתמונות את מה שקשה להסביר במילים.</p>
+    <div class="gal">
+      <figure><img src="img/art-worlds.jpg" alt="איור: ארבעה עולמות, אצילות, בריאה, יצירה ועשייה" loading="lazy"><figcaption>ארבעה עולמות</figcaption></figure>
+      <figure><img src="img/art-layers.jpg" alt="איור: חמש רמות הנשמה, נפש, רוח, נשמה, חיה ויחידה" loading="lazy"><figcaption>חמש רמות הנשמה</figcaption></figure>
+      <figure><img src="img/art-descent.jpg" alt="איור: הנשמה יורדת מעולם הבריאה לעולם העשייה" loading="lazy"><figcaption>הירידה לעולם העשייה</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="warm">
+  <div class="wrap">
+    <p class="eyebrow">למארחים</p>
+    <h2>שלושה צעדים עד לערב אצלכם</h2>
+    <ol class="steps">
+      <li><b aria-hidden="true">1</b><h3>שולחים הודעה</h3><p>עיר, מספר משתתפים משוער ומועד שנוח לכם.</p></li>
+      <li><b aria-hidden="true">2</b><h3>מדברים</h3><p>בודקים התאמה, מדברים על המחיר וקובעים תאריך.</p></li>
+      <li><b aria-hidden="true">3</b><h3>מארחים</h3><p>מזמינים את האנשים שלכם, ואני מגיע עם ההרצאה. למצגת מספיקה טלוויזיה.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split">
+    <div>
+      <p class="eyebrow">לפני שמזמינים חברים</p>
+      <h2>מה מארחים רוצים לדעת</h2>
+    </div>
+    <div class="faq">
+      <details><summary>צריך להיות דתיים או להכיר קבלה?</summary><p>לא. התוכן נבנה לקהל רחב, כולל חילונים ומסורתיים. המושגים מוסברים בשפה פשוטה, ולא צריך ידע מוקדם.</p></details>
+      <details><summary>אפשר לשאול ולדבר, או שרק מקשיבים?</summary><p>אפשר. יש בערב זמן לשאלות ולשיחה.</p></details>
+      <details><summary>יש תקשורים אישיים בערב?</summary><p>רק למי שמבקש. הערב עצמו הוא הרצאה, ואף אחד לא צריך לעבור תקשור כדי להשתתף.</p></details>
+      <details><summary>על מה זה מבוסס?</summary><p>על חכמת הקבלה, מוגשת בשפה פשוטה ומלווה במצגת חזותית.</p></details>
+      <details><summary>מדברים גם על מוות?</summary><p>כן. אחת התחנות עוסקת במה שקורה לנשמה אחרי המוות. אם יש בקבוצה מי שהנושא רגיש עבורו, כדאי לספר לי כבר בשיחה.</p></details>
+      <details><summary>מה צריך להכין בבית?</summary><p>למצגת מספיקה טלוויזיה.</p></details>
+      <details><summary>כמה זה עולה?</summary><p>את המחיר אמסור בשיחה, לפני שמתחייבים לתאריך.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap about">
+    <div class="photo"><img src="img/koby.jpg" alt="קובי חיון" width="700" height="700" loading="lazy"></div>
+    <div>
+      <p class="eyebrow">מי מגיע אליכם הביתה</p>
+      <h2>קובי חיון</h2>
+      <p class="lead">מתקשר קבלי, מאמן אישי ומרצה מראשון לציון. מלווה אנשים בתהליכי התפתחות אישית רוחניים, ומחבר בין עולם הנשמה לחיים המעשיים: מציאת הייעוד, הדיוק שלו וחיים עם משמעות.</p>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="contact">
+  <div class="wrap">
+    <svg viewBox="0 0 340 190" aria-hidden="true">
+      <path d="M110 46 170 14l60 32" fill="none" stroke="#C6A25B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <g stroke="#C6A25B" stroke-opacity=".3">
+        <path d="M170 115 170 62M170 115 232 72M170 115 296 104M170 115 262 152M170 115 205 178M170 115 135 178M170 115 78 152M170 115 44 104M170 115 108 72"/>
+      </g>
+      <g fill="#F3DFAE">
+        <circle cx="170" cy="62" r="5"/><circle cx="232" cy="72" r="5"/><circle cx="296" cy="104" r="5"/><circle cx="262" cy="152" r="5"/><circle cx="205" cy="178" r="5"/><circle cx="135" cy="178" r="5"/><circle cx="78" cy="152" r="5"/><circle cx="44" cy="104" r="5"/><circle cx="108" cy="72" r="5"/><circle cx="170" cy="115" r="9"/>
+      </g>
+    </svg>
+    <h2>את מי תזמינו לסלון?</h2>
+    <p class="lead">ערב אחד על ייעוד ומשמעות, עם האנשים שחשוב לכם לדבר איתם. ספרו לי איפה אתם, כמה תהיו ומתי נוח, ונבדוק יחד אם הוא מתאים לכם.</p>
+    <div class="actions">
+      <a id="finalBtn" class="btn wa" href="https://wa.me/972524443503?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A7%D7%95%D7%91%D7%99%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%D7%A9%D7%9C%20%22%D7%9E%D7%A1%D7%A2%D7%94%20%D7%A9%D7%9C%20%D7%A0%D7%A9%D7%9E%D7%94%22%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%93%D7%95%D7%A7%20%D7%A2%D7%A8%D7%91%20%D7%9C%D7%97%D7%95%D7%92%20%D7%91%D7%99%D7%AA.%0A%D7%A2%D7%99%D7%A8%3A%20%0A%D7%9B%D7%9E%D7%94%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%20%D7%91%D7%A2%D7%A8%D7%9A%3A%20%0A%D7%9E%D7%95%D7%A2%D7%93%20%D7%A9%D7%A0%D7%95%D7%97%20%D7%9C%D7%A0%D7%95%3A%20" target="_blank" rel="noopener" data-track="whatsapp_click" data-place="final"><svg aria-hidden="true" style="width:22px;margin:0"><use href="#chat"/></svg>לבדיקת תאריך בוואטסאפ</a>
+      <a class="call" href="tel:+972524443503" data-track="call_click" data-place="final">או בשיחת טלפון: <bdi dir="ltr">052-4443503</bdi></a>
+    </div>
+    <p class="num">קובי חיון</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© קובי חיון · מסעה של נשמה</div>
+</footer>
+
+<div class="sticky off" id="sticky">
+  <a class="btn wa" href="https://wa.me/972524443503?text=%D7%A9%D7%9C%D7%95%D7%9D%20%D7%A7%D7%95%D7%91%D7%99%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%90%D7%AA%20%D7%94%D7%A2%D7%9E%D7%95%D7%93%20%D7%A9%D7%9C%20%22%D7%9E%D7%A1%D7%A2%D7%94%20%D7%A9%D7%9C%20%D7%A0%D7%A9%D7%9E%D7%94%22%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%91%D7%93%D7%95%D7%A7%20%D7%A2%D7%A8%D7%91%20%D7%9C%D7%97%D7%95%D7%92%20%D7%91%D7%99%D7%AA.%0A%D7%A2%D7%99%D7%A8%3A%20%0A%D7%9B%D7%9E%D7%94%20%D7%9E%D7%A9%D7%AA%D7%AA%D7%A4%D7%99%D7%9D%20%D7%91%D7%A2%D7%A8%D7%9A%3A%20%0A%D7%9E%D7%95%D7%A2%D7%93%20%D7%A9%D7%A0%D7%95%D7%97%20%D7%9C%D7%A0%D7%95%3A%20" target="_blank" rel="noopener" data-track="whatsapp_click" data-place="sticky"><svg aria-hidden="true"><use href="#chat"/></svg>לבדיקת תאריך בוואטסאפ</a>
+  <a class="btn tel" href="tel:+972524443503" data-track="call_click" data-place="sticky">חיוג</a>
+</div>
+
+<script>
+(function(){
+  // קישור עם ?src=whatsapp או ?src=facebook מוסיף את המקור להודעה, כדי לדעת מאיפה הגיע כל מארח.
+  var src = new URLSearchParams(location.search).get('src') || '';
+  var from = {whatsapp:' (הגעתי מוואטסאפ)', facebook:' (הגעתי מפייסבוק)'}[src];
+  if (from) document.querySelectorAll('a.wa').forEach(function(a){
+    a.href = a.href.replace(encodeURIComponent('לחוג בית.'), encodeURIComponent('לחוג בית' + from + '.'));
+  });
+
+  // מדידה: האירועים נכנסים ל-dataLayer וגם ל-gtag / fbq אם יוטמעו. לחיצה היא מדד ביניים, לא פנייה שהתקבלה.
+  window.dataLayer = window.dataLayer || [];
+  function track(name, place){
+    window.dataLayer.push({event: name, place: place, src: src});
+    if (window.gtag) window.gtag('event', name, {place: place, src: src});
+    if (window.fbq) window.fbq('trackCustom', name, {place: place, src: src});
+  }
+  document.querySelectorAll('[data-track]').forEach(function(el){
+    el.addEventListener('click', function(){ track(el.dataset.track, el.dataset.place); });
+  });
+  var v = document.getElementById('vid'), done = false;
+  v.addEventListener('playing', function(){ track('video_play', 'hero'); }, {once:true});
+  v.addEventListener('ended', function(){
+    var seen = 0;
+    for (var i = 0; i < v.played.length; i++) seen += v.played.end(i) - v.played.start(i);
+    if (!done && seen >= v.duration * 0.8) { done = true; track('video_complete', 'hero'); }
+  });
+  v.querySelector('source').addEventListener('error', function(){ document.getElementById('vfail').hidden = false; });
+
+  // כפתור צף במובייל: מוסתר כשכפתור ראשי אחר נראה במלואו
+  var bar = document.getElementById('sticky'), seenBtn = {};
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ seenBtn[e.target.id] = e.intersectionRatio >= 0.99; });
+      bar.classList.toggle('off', !!(seenBtn.heroBtn || seenBtn.finalBtn));
+    }, {threshold:[0, 0.99, 1]});
+    io.observe(document.getElementById('heroBtn'));
+    io.observe(document.getElementById('finalBtn'));
+  } else {
+    bar.classList.remove('off');
+  }
+})();
+</script>
+</body>
+</html>
