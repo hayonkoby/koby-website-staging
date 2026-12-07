@@ -2,7 +2,6 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>קובי חיון - מחבר עולמות בשבילך | סדנאות, אימון וליווי</title>
 <meta name="description" content="סדנאות, אימון וליווי לבעלי עסקים, לחברות וארגונים ולאנשים פרטיים.">
@@ -14,15 +13,19 @@
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/home.css">
 <style>
-.dec-link{display:flex;justify-content:center;align-items:center;gap:12px;margin-bottom:32px;padding:14px 20px;border-radius:var(--radius);background:var(--navy-deep);color:#fff;font:700 1.15rem/1.4 var(--head);text-align:center;text-decoration:none;box-shadow:var(--shadow)}
-.dec-link span{color:var(--sun)}
+.top-links{display:flex;gap:10px;margin-bottom:18px}
+.dec-link{display:flex;justify-content:center;align-items:center;gap:8px;padding:7px 14px;border-radius:10px;background:var(--navy-deep);color:#fff;font:700 .95rem/1.35 var(--head);text-align:center;text-decoration:none}
+.dec-link>span:not(.long){color:var(--sun)}
 .dec-link:hover{background:var(--navy)}
 .dec-link:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
-.masa-link,.masa-link:hover{background:#fff;color:var(--navy-deep);border:2px solid var(--sun)}
-.masa-link:hover{background:#FFF7E8}
-.dec-link+.masa-link{margin-top:-20px}
-@media (max-width:600px){.dec-link.masa-link{flex-direction:column;gap:8px;padding-inline:14px;text-wrap:balance}.masa-link span{display:none}}
-.masa-link b{flex:none;padding:2px 12px;border-radius:6px;background:var(--sun);color:var(--navy-deep);font-size:.95rem}
+.dec-link.masa-link{flex:1;background:#fff;color:var(--navy-deep);border:1px solid var(--sun)}
+.dec-link.masa-link:hover{background:#FFF7E8}
+.masa-link b{flex:none;padding:0 8px;border-radius:5px;background:var(--sun);color:var(--navy-deep);font-size:.85rem}
+@media (max-width:900px){.top-links{flex-direction:column;gap:6px;margin-bottom:14px}.dec-link{font-size:.86rem;padding:6px 10px}.masa-link .long{display:none}}
+.audiences{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:1000px){.audiences{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){.audiences{grid-template-columns:1fr}}
+@media (max-width:900px){.portrait-wrap{width:140px}}
 </style>
 </head>
 <body id="top">
@@ -106,11 +109,12 @@
             <a href="articles/index.html#mindset">הצלחה וחשיבה</a>
           </div>
         </li>
+        <li><a class="top" href="masa-haneshama/">מסעה של נשמה</a></li>
         <li><a class="top" href="about.html">עליי</a></li>
         <li><a class="top" href="testimonials.html">המלצות</a></li>
         <li><a class="top" href="contact.html">צור קשר</a></li>
       </ul>
-      <a class="btn btn-sun" href="#contact">לשיחת היכרות</a>
+      <a class="btn btn-sun" href="https://calendly.com/hayonkoby/meetmefaceorzoom" target="_blank" rel="noopener">לשיחת היכרות</a>
     </nav>
   </div>
 </header>
@@ -119,27 +123,29 @@
 <!-- ================= Hero ================= -->
 <section class="hero">
   <div class="wrap">
+    <div class="top-links">
     <a class="dec-link" href="december-2026/">להרצאות חודש דצמבר 2026 <span aria-hidden="true">←</span></a>
-    <a class="dec-link masa-link" href="masa-haneshama/"><b>חדש</b> הרצאה לחוגי בית וארגונים - מסעה של נשמה: לגלות את הייעוד בחיים <span aria-hidden="true">←</span></a>
+    <a class="dec-link masa-link" href="masa-haneshama/"><b>חדש</b> <span class="long">הרצאה לחוגי בית וארגונים - </span>מסעה של נשמה: לגלות את הייעוד בחיים <span aria-hidden="true">←</span></a>
+    </div>
     <div class="hero-grid">
       <div>
         <div class="eyebrow">סדנאות · אימון · ליווי</div>
         <h1>הופכים ידע, קשרים וטכנולוגיה <em>להתקדמות מעשית</em></h1>
         <p class="lead">סדנאות LinkedIn ובינה מלאכותית, אימון אישי ועסקי וליווי מנהלים, עם כלים ודרך פעולה שמחוברים למטרות שלכם.</p>
         <div class="hero-cta">
-          <a class="btn btn-sun" href="#contact">לשיחת היכרות</a>
+          <a class="btn btn-sun" href="https://calendly.com/hayonkoby/meetmefaceorzoom" target="_blank" rel="noopener">לשיחת היכרות</a>
           <a class="btn btn-ghost" href="#workshops">לראות את הסדנאות</a>
         </div>
       </div>
       <div class="portrait-wrap">
         <img class="portrait" src="images/koby.jpg" alt="קובי חיון" width="360" height="360">
-        <span class="badge b1"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-award"/></svg>15+ שנות אימון</span>
+        <span class="badge b1"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-award"/></svg>מאמן מאז 2008</span>
         <span class="badge b2"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg>23,000+ עוקבים</span>
         <span class="badge b3"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-globe"/></svg>זום ופרונטלי</span>
       </div>
     </div>
 
-    <!-- שלוש כניסות לפי קהל -->
+    <!-- כניסות לפי קהל -->
     <div class="audiences" id="who">
       <a class="aud a1" href="coaching/personal-coaching.html">
         <span class="tile"><svg class="ic lg" aria-hidden="true" focusable="false"><use href="#i-user"/></svg></span>
@@ -158,6 +164,12 @@
         <div class="who">אני מייצג ארגון</div>
         <p>מחפש סדנה או ליווי לצוות, למנהלים ולארגון.</p>
         <span class="go">סדנאות וליווי לארגונים</span>
+      </a>
+      <a class="aud a4" href="masa-haneshama/">
+        <span class="tile"><svg class="ic lg" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span>
+        <div class="who">מסעה של נשמה</div>
+        <p>הרצאה לחוגי בית ולארגונים: לגלות את הייעוד בחיים.</p>
+        <span class="go">לפרטים על ההרצאה</span>
       </a>
     </div>
   </div>
@@ -253,7 +265,7 @@
           <div class="body">
             <h3>אתגר הנטוורקינג</h3>
             <p>רשת קשרים ושיתופי פעולה</p>
-            <div class="meta"><span class="chip">זום · 4 מפגשים</span><span class="go">לפרטים ומועדים ←</span></div>
+            <div class="meta"><span class="chip">זום · 3 מפגשים</span><span class="go">לפרטים ומועדים ←</span></div>
           </div>
         </a>
         <a class="wcard t4" href="workshops/glass-ceiling.html">
@@ -268,8 +280,8 @@
           <div class="banner"><span class="ring"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-rocket"/></svg></span></div>
           <div class="body">
             <h3>בונים עסק</h3>
-            <p>ליווי עסקי קבוצתי לשלושה חודשים</p>
-            <div class="meta"><span class="chip">3 חודשים</span><span class="go">לפרטים ומועדים ←</span></div>
+            <p>תהליך עסקי קבוצתי של 5 מפגשים</p>
+            <div class="meta"><span class="chip">5 מפגשים</span><span class="go">לפרטים ומועדים ←</span></div>
           </div>
         </a>
         <a class="wcard t3" href="workshops/success-principles.html">
@@ -369,8 +381,8 @@
           <div class="banner"><span class="ring"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-rocket"/></svg></span></div>
           <div class="body">
             <h3>בונים עסק</h3>
-            <p>ליווי עסקי קבוצתי לשלושה חודשים</p>
-            <div class="meta"><span class="chip">3 חודשים</span><span class="go">לפרטים ומועדים ←</span></div>
+            <p>תהליך עסקי קבוצתי של 5 מפגשים</p>
+            <div class="meta"><span class="chip">5 מפגשים</span><span class="go">לפרטים ומועדים ←</span></div>
           </div>
         </a>
       </div>
@@ -416,7 +428,7 @@
 <!-- ================= נתונים ================= -->
 <section class="numbers" aria-label="נתונים">
   <div class="wrap num-grid">
-    <div class="num"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-award"/></svg><b><bdi dir="ltr">15+</bdi></b><span>שנות אימון והדרכה</span></div>
+    <div class="num"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-award"/></svg><b>2008</b><span>תחילת האימון וההדרכה</span></div>
     <div class="num"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg><b><bdi dir="ltr">23,000+</bdi></b><span>עוקבים בלינקדאין</span></div>
     <div class="num"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-layers"/></svg><b>16</b><span>סדנאות ותהליכים</span></div>
     <div class="num"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-heart"/></svg><b>3</b><span>מסלולי ליווי</span></div>
@@ -491,5 +503,6 @@
 <script src="js/track.js" defer></script>
 <script src="js/main.js"></script>
 <script src="js/home.js"></script>
+<script src="/js/kc.js" defer></script>
 </body>
 </html>
