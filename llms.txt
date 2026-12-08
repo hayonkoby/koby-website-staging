@@ -22,6 +22,8 @@
 - [מסעה של נשמה](https://kobycoach.co.il/masa-haneshama/): הרצאה על ייעוד ומשמעות
 
 ## ידע
+- [מודל AI8](https://kobycoach.co.il/articles/ai8-model.html): איך הופכים צורך עסקי לתהליך עבודה עם AI שאפשר להריץ, לבדוק ולשפר. שמונת שלבי מודל AI8 של קובי חיון, עם דוגמה.
+- [מדריך לינקדאין לעסקים B2B](https://kobycoach.co.il/articles/linkedin-b2b-guide.html): מדריך מעשי לבעלי עסקים: מטרה וקהל, פרופיל, חיפוש, פניות, תוכן ושגרה. איך עובדים בלינקדאין כרצף אחד, בלי ספאם ובלי בוטים.
 - [מאמרים](https://kobycoach.co.il/articles/)
 
 ## אודות

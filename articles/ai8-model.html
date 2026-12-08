@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מודל AI8: שמונה שלבים לעבודה עם בינה מלאכותית | קובי חיון</title>
+<meta name="description" content="איך הופכים צורך עסקי לתהליך עבודה עם AI שאפשר להריץ, לבדוק ולשפר. שמונת שלבי מודל AI8 של קובי חיון, עם דוגמה.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Rubik:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/workshop.css">
+<link rel="stylesheet" href="../css/articles.css">
+<style id="home-bar-style">
+.home-bar{display:flex;justify-content:flex-start;padding:6px 16px;background:#0D2C4D;direction:rtl}
+.home-bar a{display:inline-flex;align-items:center;gap:8px;min-height:32px;padding:2px 14px;border:1px solid rgba(255,255,255,.45);border-radius:6px;color:#fff;font:700 14px/1.4 Heebo,Assistant,Arial,sans-serif;text-decoration:none}
+.home-bar a:hover{background:#174A7C;color:#fff}
+.home-bar a:focus-visible{outline:3px solid #F2A31B;outline-offset:2px}
+.home-bar span{color:#F2A31B}
+</style>
+<link rel="canonical" href="https://kobycoach.co.il/articles/ai8-model.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="he_IL">
+<meta property="og:site_name" content="קובי חיון - מחבר עולמות בשבילך">
+<meta property="og:title" content="מודל AI8: שמונה שלבים לעבודה עם בינה מלאכותית">
+<meta property="og:description" content="איך הופכים צורך עסקי לתהליך עבודה עם AI שאפשר להריץ, לבדוק ולשפר. שמונת שלבי מודל AI8 של קובי חיון, עם דוגמה.">
+<meta property="og:url" content="https://kobycoach.co.il/articles/ai8-model.html">
+<meta property="og:image" content="https://kobycoach.co.il/images/og-default.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"מודל AI8: איך עובדים עם בינה מלאכותית בשמונה שלבים","datePublished":"2026-12-08","inLanguage":"he-IL","image":"https://kobycoach.co.il/images/og-default.jpg","mainEntityOfPage":"https://kobycoach.co.il/articles/ai8-model.html","author":{"@type":"Person","@id":"https://kobycoach.co.il/#koby","name":"קובי חיון","url":"https://kobycoach.co.il/about.html"},"publisher":{"@type":"ProfessionalService","@id":"https://kobycoach.co.il/#business","name":"קובי חיון - מחבר עולמות בשבילך"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"בית","item":"https://kobycoach.co.il/"},{"@type":"ListItem","position":2,"name":"מאמרים","item":"https://kobycoach.co.il/articles/"},{"@type":"ListItem","position":3,"name":"מודל AI8: איך עובדים עם בינה מלאכותית בשמונה שלבים","item":"https://kobycoach.co.il/articles/ai8-model.html"}]}</script>
+<style>.art-body h2{margin:1.6em 0 .4em;font-size:1.5rem}.art-body h3{margin:1.2em 0 .2em;font-size:1.15rem}</style>
+</head>
+<body id="top">
+<div class="home-bar"><a href="https://kobycoach.co.il/"><span aria-hidden="true">→</span>לדף הבית</a></div>
+<a class="skip" href="#main">דילוג לתוכן הראשי</a>
+
+<!-- ================= תפריט (זהה לעמוד הבית) ================= -->
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="/" aria-label="קובי חיון, מחבר עולמות בשבילך. לעמוד הבית"><span class="logo-t"><b>קובי חיון</b><i><span class="dash" aria-hidden="true"> - </span>מחבר עולמות בשבילך</i></span></a>
+    <button class="burger" aria-label="פתיחת תפריט" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="תפריט ראשי">
+      <ul>
+        <li><a class="top" href="/">בית</a></li>
+        <li class="has-menu">
+          <button class="top" aria-expanded="false" aria-haspopup="true">סדנאות
+            <svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 3l4 4 4-4"/></svg>
+          </button>
+          <div class="menu">
+            <a href="../workshops/"><strong>כל הסדנאות וההרצאות</strong></a>
+            <a href="/#ws-business"><strong>סדנאות לבעלי עסקים</strong></a>
+            <a href="/#ws-orgs"><strong>סדנאות לחברות וארגונים</strong></a>
+            <a href="/#programs"><strong>תהליכים קבוצתיים</strong></a>
+          </div>
+        </li>
+        <li class="has-menu">
+          <button class="top" aria-expanded="false" aria-haspopup="true">ליווי
+            <svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 3l4 4 4-4"/></svg>
+          </button>
+          <div class="menu">
+            <a href="../coaching/personal-coaching.html">אימון אישי</a>
+            <a href="../coaching/business-coaching.html">אימון עסקי</a>
+            <a href="../coaching/org-leadership-coaching.html">ליווי ארגוני ומנהלים</a>
+          </div>
+        </li>
+        <li class="has-menu">
+          <button class="top" aria-expanded="false" aria-haspopup="true">מאמרים
+            <svg class="chev" viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 3l4 4 4-4"/></svg>
+          </button>
+          <div class="menu">
+            <a href="../articles/index.html"><strong>כל המאמרים</strong></a>
+            <a href="../articles/index.html#linkedin">לינקדאין ושיווק</a>
+            <a href="../articles/index.html#ai">בינה מלאכותית ואוטומציה</a>
+            <a href="../articles/index.html#money">תמחור וכסף</a>
+            <a href="../articles/index.html#growth">ניהול וצמיחה עסקית</a>
+            <a href="../articles/index.html#coaching">ליווי ואימון</a>
+            <a href="../articles/index.html#mindset">הצלחה וחשיבה</a>
+          </div>
+        </li>
+        <li><a class="top" href="../masa-haneshama/">מסעה של נשמה</a></li>
+        <li><a class="top" href="../about.html">עליי</a></li>
+        <li><a class="top" href="../testimonials.html">המלצות</a></li>
+        <li><a class="top" href="../contact.html">צור קשר</a></li>
+      </ul>
+      <a class="btn btn-sun" href="../contact.html">צור קשר</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="w-hero plain art-hero"><div class="wrap">
+  <div class="crumbs"><a href="/">בית</a> › <a href="index.html">מאמרים</a> › בינה מלאכותית ואוטומציה</div>
+  <span class="pill">בינה מלאכותית ואוטומציה</span>
+  <h1 class="art-h1">מודל AI8: איך עובדים עם בינה מלאכותית בשמונה שלבים</h1>
+  <p class="art-meta"><time datetime="2026-12-08">8 בדצמבר 2026</time> · 2 דק׳ קריאה · קובי חיון</p>
+</div></section>
+<article class="w-sec art"><div class="wrap art-w">
+  <div class="art-body">
+      <p>רוב האנשים פותחים את ChatGPT או את Claude, כותבים שאלה ומקווים לטוב. לפעמים יוצא מצוין, לפעמים גנרי, ואין דרך לדעת למה. מודל AI8 הוא השיטה שאני מלמד כדי לצאת מזה: לפני הפרומפט מגדירים את התוצאה שרוצים ליצור בעולם האמיתי, ואחריו בודקים.</p>
+      <h2>שמונת השלבים</h2>
+      <h3>1. זהות והקשר</h3>
+      <p>מי עובד על המשימה, עבור מי, ובאיזו מציאות. כלי שלא יודע מה העסק שלכם ולמי אתם מוכרים יחזיר תשובה שמתאימה לכולם.</p>
+      <h3>2. תוצאה לפני משימה</h3>
+      <p>מה צריך לקרות בעולם האמיתי, ואיך ייראה תוצר שמשרת את זה. "פוסט" הוא תוצר. שיחה עם לקוח מתאים היא תוצאה.</p>
+      <h3>3. בסיס המידע</h3>
+      <p>על אילו נתונים, מסמכים, דוגמאות ומקורות עובדים. חומר אמיתי בתוך השיחה משפר את התשובה.</p>
+      <h3>4. פירוק התהליך</h3>
+      <p>אילו שלבים צריך לבצע, באיזה סדר, ואיפה נדרשת החלטה אנושית.</p>
+      <h3>5. מנוע וכלים</h3>
+      <p>איזו יכולת באמת נדרשת: כתיבה, חיפוש, מחקר, ניתוח קבצים או אוטומציה. את הכלי בוחרים אחרי שמבינים את התהליך.</p>
+      <h3>6. סביבת העבודה</h3>
+      <p>מה דורש שיחה רגילה, מה דורש עבודה עם קבצים, ומה מתאים לסוכן או לעבודה בקוד.</p>
+      <h3>7. הוראות ופרומפט</h3>
+      <p>מה המשימה, מה התוצר, אילו מגבלות חלות ומה הקריטריונים לאיכות.</p>
+      <h3>8. בקרה ולמידה</h3>
+      <p>בודקים אמת, היגיון, ישימות וסיכון. מתקנים, ומעדכנים את ההוראות לפעם הבאה. המהירות גדלה, האחריות נשארת.</p>
+      <h2>דוגמה: מייל המשך אחרי פגישה</h2>
+      <p>במקום לבקש "תכתוב מייל ללקוח", עוברים על השלבים: מי אני ומה אני מציע; התוצאה היא שהלקוח יקבע פגישה נוספת; החומר הוא סיכום הפגישה וההצעה; התהליך הוא לחלץ את מה שהלקוח אמר שחשוב לו, לנסח, ולעצור לאישור שלי לפני שליחה; ההוראות כוללות אורך, טון ומה אסור להבטיח; ובסוף בודקים שכל פרט במייל נכון.</p>
+      <h2>לפני שמזינים מידע</h2>
+      <p>לא מזינים סיסמאות, מספרי כרטיס, תעודות זהות או סודות. ובודקים עובדות: בינה מלאכותית עלולה להמציא שמות, מספרים ומקורות ולהישמע בטוחה.</p>
+      <h2>רוצים לתרגל על משימה מהעסק שלכם?</h2>
+      <p>בסדנת <a href="../workshops/ai-chatgpt-workshop.html">סבא ג'פטו לעסקים</a> עובדים לפי מודל AI8. לבניית תהליכים שהכלי מבצע בעצמו, ראו את <a href="../workshops/claude-code-for-business.html">קלוד קוד לעסקים</a>. לצוותים בארגון: <a href="../workshops/org-ai-made-easy.html">בינה מלאכותית בקלי קלות</a>.</p>
+  </div>
+  <p class="art-service">רוצים לתרגל את המודל על העסק שלכם? <a href="../workshops/ai-chatgpt-workshop.html">סדנת סבא ג'פטו לעסקים</a></p>
+  <div class="art-by"><b>קובי חיון</b><span>מאמן אישי ועסקי, מרצה ומנחה סדנאות. מלווה בעלי עסקים, מנהלים וארגונים להצלחה ומצוינות.</span><a class="btn btn-sun" href="../contact.html">בואו נדבר</a></div>
+</div></article>
+<section class="w-sec art-more"><div class="wrap"><div class="kicker">עוד מאמרים</div><div class="agrid"><a class="acard" href="businesses-in-chatgpt.html"><img src="../images/articles/43428.jpg" alt="" loading="lazy" decoding="async"><span class="acard-b"><span class="acard-m">בינה מלאכותית ואוטומציה · 2 דק׳ קריאה</span><strong>רשמתם כבר את העסק שלכם ב-ChatGPT? אל תפספסו</strong><span class="acard-x">שיחת המכירה הראשונה עם הלקוח הבא שלכם עשויה להתקיים עוד לפני שתדעו שהוא מתעניין בכם, מול נציג AI של העסק בתוך ChatGPT. מה זה Businesses in ChatGPT ואיך כדאי להיערך.</span></span></a><a class="acard" href="automations.html"><img src="../images/articles/32898.jpg" alt="" loading="lazy" decoding="async"><span class="acard-b"><span class="acard-m">בינה מלאכותית ואוטומציה · 1 דק׳ קריאה</span><strong>אוטומציות- הדרך ליעל את העסק שלכם</strong><span class="acard-x">אוטומציות: הדבר הגדול הבא בעולם העסקים, מייעלות, משפרות ביצועים, חוסכות זמן, כמאמן שעובד און ליין כבר שנים רבות, אוטומציות הן &quot;הרמה להנחתה&quot; וממש…</span></span></a><a class="acard" href="chatgpt-gender.html"><img src="../images/articles/43267.jpg" alt="" loading="lazy" decoding="async"><span class="acard-b"><span class="acard-m">בינה מלאכותית ואוטומציה · 2 דק׳ קריאה</span><strong>צ'אט ג'י פי טי זה זכר או נקבה?</strong><span class="acard-x">יכול להיות ששני אנשים ישאלו את ChatGPT בדיוק את אותה שאלה, אבל יקבלו תשובות שונות רק בגלל שאחד פונה אליו בלשון זכר והשני בלשון נקבה? מחשבה שלא עזבה…</span></span></a></div><p class="note"><a href="index.html" style="text-decoration:underline">לכל המאמרים</a></p></div></section>
+<section class="price"><div class="wrap"><h2>רוצים לדבר על העסק שלכם?</h2><p class="fine" style="font-size:1.1rem;max-width:36em;margin-inline:auto">שיחת היכרות ללא עלות ובלי התחייבות: נבין מה אתם מחפשים ונמצא את המסלול המתאים.</p><div class="hero-cta" style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center"><a class="btn btn-sun" href="../contact.html">צור קשר</a><a class="btn btn-wa" href="https://wa.me/972524443503" rel="noopener">ווטסאפ</a></div></div></section>
+</main>
+
+<footer class="w-foot">
+  <div class="wrap">
+    <span>© <span id="year"></span> קובי חיון · מאמן אישי ועסקי, מרצה ומנחה סדנאות ארגוניות, ניהול והעצמה</span>
+    <span class="legal"><a href="../terms.html">תנאי שימוש</a> · <a href="../privacy.html">מדיניות פרטיות</a> · <a href="../accessibility.html">הצהרת נגישות</a></span>
+    <img src="../images/logo.jpg" alt="Koby Hayon Business Coaching" loading="lazy">
+    <span class="social-links" style="display:block;width:100%;flex-basis:100%;grid-column:1/-1;text-align:center;padding-bottom:clamp(0px,(600px - 100vw) * 100,72px)"><a href="https://www.linkedin.com/in/hayonkoby/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;display:inline-block;padding:4px 0">לינקדאין</a> · <a href="https://www.facebook.com/kobycoach" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;display:inline-block;padding:4px 0">פייסבוק עסקי</a> · <a href="https://www.facebook.com/y.qb.ys.wr/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;display:inline-block;padding:4px 0">פייסבוק: תקשור קבלי</a></span>
+  </div>
+</footer>
+
+<script src="../js/track.js" defer></script>
+<script src="../js/main.js"></script>
+<script src="/js/kc.js" defer></script>
+</body>
+</html>
