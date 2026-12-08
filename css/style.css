@@ -225,3 +225,4 @@ footer .legal a, .w-foot .legal a { text-decoration: underline; text-underline-o
   .nav a.top, .nav button.top { padding-inline: 5px; font-size: .86rem; }
   .nav > .btn { padding: 8px 9px; font-size: .8rem; }
 }
+.logo-t .dash { white-space: pre; }
