@@ -7,12 +7,14 @@
 
 ## ליווי
 - [אימון עסקי](https://kobycoach.co.il/coaching/business-coaching.html): ליווי שוטף לבעלי עסקים
+- [ייעוץ עסקי בראשון לציון](https://kobycoach.co.il/coaching/business-consulting-rishon.html): לבעלי עסקים, בראשון לציון או בזום
 - [אימון אישי](https://kobycoach.co.il/coaching/personal-coaching.html): בזום או בראשון לציון
 - [ליווי ארגוני ומנהלים](https://kobycoach.co.il/coaching/org-leadership-coaching.html): מנהלים, צוותי מכירות והנהלות
 
 ## סדנאות והרצאות
 - [כל הסדנאות וההרצאות](https://kobycoach.co.il/workshops/)
 - [לינקדאין לעסקים](https://kobycoach.co.il/workshops/linkedin-for-business.html)
+- [הדרכת לינקדאין לארגונים](https://kobycoach.co.il/workshops/org-linkedin-training.html): למנהלים ולצוותי מכירות
 - [סבא ג'פטו לעסקים (ChatGPT)](https://kobycoach.co.il/workshops/ai-chatgpt-workshop.html)
 - [קלוד קוד לעסקים](https://kobycoach.co.il/workshops/claude-code-for-business.html)
 - [בינה מלאכותית לארגונים](https://kobycoach.co.il/workshops/org-ai-made-easy.html)
