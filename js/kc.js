@@ -1,4 +1,4 @@
-/* קוד משותף לכל עמודי האתר: מדידה וכפתור ווטסאפ צף */
+/* קוד משותף לכל עמודי האתר: מדידה, תפריט נגישות וכפתור ווטסאפ צף */
 (function () {
   // מדידה: מזהה Google Analytics. אם מוחקים אותו, לא נטען שום דבר.
   var GA_ID = 'G-G3H8T77PK9';
@@ -26,6 +26,12 @@
     document.addEventListener('submit', function () { gtag('event', 'generate_lead', { page_path: location.pathname }); }, true);
     }
   }
+
+  // תפריט נגישות (js/a11y.js), בכל עמוד
+  var acc = document.createElement('script');
+  acc.src = '/js/a11y.js';
+  acc.setAttribute('data-wa', mode);
+  document.head.appendChild(acc);
 
   // כפתור ווטסאפ צף. data-wa="off" מבטל, "up" מרים מעל כפתור קיים בתחתית, "desktop" מציג רק במסך רחב (כשיש כבר פס תחתון בנייד)
   if (mode === 'off') return;
