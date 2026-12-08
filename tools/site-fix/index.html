@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>ביצוע תיקוני האתר | קובי חיון</title>
+<style>
+body{margin:0;font-family:Heebo,Arial,sans-serif;background:#F4F7FB;color:#10243C;line-height:1.7}
+main{max-width:560px;margin:0 auto;padding:40px 20px}
+h1{font-size:1.7rem;margin:0 0 8px;color:#0D2C4D}
+.btn{display:block;width:100%;box-sizing:border-box;margin:16px 0;padding:16px;border-radius:8px;border:2px solid #0D2C4D;background:#0D2C4D;color:#fff;font:700 1.1rem Heebo,Arial,sans-serif;text-align:center;text-decoration:none;cursor:pointer}
+.alt{background:#fff;color:#0D2C4D}
+textarea{width:100%;box-sizing:border-box;height:150px;padding:10px;font:inherit;border:1px solid #B9CBE0;border-radius:8px}
+</style>
+</head>
+<body>
+<main>
+<h1>ביצוע תיקוני האתר</h1>
+<p>לפתוח במחשב שבו מותקנת אפליקציית Claude. הכפתור פותח שיחה חדשה עם ההוראה כבר כתובה. כדי להתחיל, לוחצים <b>Enter</b>.</p>
+<a class="btn" href="claude://code/new?q=%D7%91%D7%A6%D7%A2%20%D7%90%D7%AA%20%D7%94%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99%D7%9D%20%D7%9E%D7%93%D7%95%D7%97%20%D7%91%D7%93%D7%99%D7%A7%D7%AA%20%D7%94%D7%90%D7%AA%D7%A8%20%D7%94%D7%90%D7%97%D7%A8%D7%95%D7%9F.%20%D7%A7%D7%A8%D7%90%20%D7%95%D7%A4%D7%A2%D7%9C%20%D7%9C%D7%A4%D7%99%20%D7%94%D7%A7%D7%95%D7%91%D7%A5%20%22%D7%94%D7%95%D7%A8%D7%90%D7%95%D7%AA%20%D7%AA%D7%99%D7%A7%D7%95%D7%9F.md%22%20%D7%91%D7%AA%D7%99%D7%A7%D7%99%D7%99%D7%94%20%22%D7%90%D7%AA%D7%A8%20%D7%90%D7%99%D7%A0%D7%98%D7%A8%D7%A0%D7%98%D7%91%D7%93%D7%99%D7%A7%D7%94%20%D7%99%D7%95%D7%9E%D7%99%D7%AA%22%20%D7%A9%D7%91%D7%AA%D7%95%D7%9A%20%D7%AA%D7%99%D7%A7%D7%99%D7%99%D7%AA%20claude%20%D7%91%D7%A9%D7%95%D7%9C%D7%97%D7%9F%20%D7%94%D7%A2%D7%91%D7%95%D7%93%D7%94%20%D7%A9%D7%9C%D7%99%20(OneDrive).%20%D7%90%D7%A0%D7%99%20%D7%9E%D7%90%D7%A9%D7%A8%20%D7%9C%D7%91%D7%A6%D7%A2%20%D7%95%D7%9C%D7%A4%D7%A8%D7%A1%D7%9D%20%D7%90%D7%AA%20%D7%94%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99%D7%9D%20%D7%A9%D7%9E%D7%95%D7%A4%D7%99%D7%A2%D7%99%D7%9D%20%D7%91%D7%93%D7%95%D7%97%20%D7%AA%D7%97%D7%AA%20%22%D7%AA%D7%99%D7%A7%D7%95%D7%A0%D7%99%D7%9D%20%D7%9E%D7%95%D7%A6%D7%A2%D7%99%D7%9D%22.%20%D7%9E%D7%94%20%D7%A9%D7%93%D7%95%D7%A8%D7%A9%20%D7%94%D7%97%D7%9C%D7%98%D7%94%20%D7%A9%D7%9C%D7%99%2C%20%D7%A9%D7%90%D7%9C%20%D7%90%D7%95%D7%AA%D7%99.">פתיחה ב-Claude</a>
+<p>לא נפתח? מעתיקים את ההוראה, פותחים ב-Claude שיחה חדשה בלשונית Code ומדביקים.</p>
+<textarea id="p" readonly aria-label="ההוראה להעתקה">בצע את התיקונים מדוח בדיקת האתר האחרון. קרא ופעל לפי הקובץ "הוראות תיקון.md" בתיקייה "אתר אינטרנטבדיקה יומית" שבתוך תיקיית claude בשולחן העבודה שלי (OneDrive). אני מאשר לבצע ולפרסם את התיקונים שמופיעים בדוח תחת "תיקונים מוצעים". מה שדורש החלטה שלי, שאל אותי.</textarea>
+<button class="btn alt" type="button" id="c">העתקת ההוראה</button>
+</main>
+<script>
+document.getElementById('c').addEventListener('click', function () {
+  var t = document.getElementById('p'), b = this;
+  t.select();
+  (navigator.clipboard ? navigator.clipboard.writeText(t.value) : Promise.reject())
+    .catch(function () { document.execCommand('copy'); })
+    .then(function () { b.textContent = 'הועתק'; });
+});
+</script>
+</body>
+</html>
