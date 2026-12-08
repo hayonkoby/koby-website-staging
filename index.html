@@ -13,7 +13,21 @@
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/home.css">
 <style>
-.top-links{display:flex;gap:10px;margin-bottom:18px}
+.top-links{display:flex;flex-direction:column;gap:8px;margin-bottom:18px}
+.ev-bar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:6px 14px;border-radius:10px;background:var(--navy-deep);color:#fff;font:700 .95rem/1.35 var(--head)}
+.ev-bar[hidden]{display:none}
+.ev-tag{flex:none;padding:2px 10px;border-radius:5px;background:var(--sun);color:var(--navy-deep);font-size:.82rem}
+.ev-item{flex:1 1 320px;display:flex;align-items:center;justify-content:center;min-height:32px;color:#fff;text-align:center;text-decoration:none;transition:opacity .35s}
+.ev-item:hover{text-decoration:underline}
+.ev-item b{color:var(--sun);margin-inline-end:8px}
+.ev-item.fade{opacity:0}
+.ev-ctrl{display:flex;align-items:center;gap:4px;margin-inline-start:auto}
+.ev-ctrl button{width:30px;height:30px;border:1px solid rgba(255,255,255,.35);border-radius:7px;background:transparent;color:#fff;font:700 .8rem/1 Arial;cursor:pointer}
+.ev-ctrl button:hover{background:rgba(255,255,255,.14)}
+.ev-all{color:#fff;font-size:.85rem;margin-inline-start:8px;white-space:nowrap}
+.ev-bar a:focus-visible,.ev-bar button:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+@media (max-width:900px){.ev-bar{font-size:.88rem;padding:8px 10px}.ev-item{flex-basis:100%;order:3;min-height:3em}.ev-item b{display:block;margin:0}.ev-ctrl{order:2;gap:3px}.ev-bar{column-gap:6px}.ev-tag{font-size:.76rem;padding:2px 7px}.ev-ctrl button{width:27px;height:28px}.ev-all{font-size:.76rem;margin-inline-start:3px}}
+@media (prefers-reduced-motion:reduce){.ev-item{transition:none}}
 .dec-link{display:flex;justify-content:center;align-items:center;gap:8px;padding:7px 14px;border-radius:10px;background:var(--navy-deep);color:#fff;font:700 .95rem/1.35 var(--head);text-align:center;text-decoration:none}
 .dec-link>span:not(.long){color:var(--sun)}
 .dec-link:hover{background:var(--navy)}
@@ -138,7 +152,72 @@
 <section class="hero">
   <div class="wrap">
     <div class="top-links">
-    <a class="dec-link" href="december-2026/">להרצאות חודש דצמבר 2026 <span aria-hidden="true">←</span></a>
+    <div class="ev-bar" id="ev-bar" role="region" aria-label="ההרצאות והסדנאות הקרובות">
+      <span class="ev-tag">האירועים הבאים שלנו</span>
+      <a class="ev-item" id="ev-item" href="december-2026/">להרצאות ולסדנאות הקרובות ←</a>
+      <span class="ev-ctrl">
+        <button type="button" id="ev-prev" aria-label="הקודם">→</button>
+        <button type="button" id="ev-play" aria-label="עצירת ההחלפה">❚❚</button>
+        <button type="button" id="ev-next" aria-label="הבא">←</button>
+        <a class="ev-all" id="ev-all" href="december-2026/">לכל דצמבר</a>
+      </span>
+    </div>
+    <script>
+    /* ההרצאות הקרובות. להוספה: שורה חדשה. כל מועד נעלם מעצמו כשהוא מתחיל. */
+    (function(){
+      var events=[
+        {title:'וובינר היכרות עם ספירל, ללא עלות',url:'spiral-webinar/',dates:[['2026-12-10T20:00','יום ה׳ 10.12, 20:00'],['2026-12-17T20:00','יום ה׳ 17.12, 20:00'],['2026-12-21T10:30','יום ב׳ 21.12, 10:30']]},
+        {title:'לינקדאין לעסקים, שני מפגשי זום',url:'linkedin-workshops/',dates:[['2026-12-15T09:30','15 + 22.12, 09:30']]},
+        {title:'סדנת AI מעשית בזום',url:'ai-breakthrough/',dates:[['2026-12-17T10:00','יום ה׳ 17.12, 10:00']]},
+        {title:'בונים עסק, חמישה מפגשי זום',url:'bonim-esek/',dates:[['2026-12-23T17:30','מיום ד׳ 23.12, 17:30']]},
+        {title:'מסעה של נשמה, הרצאה ללא עלות',url:'https://bizlive.co.il/event/90712/',dates:[['2026-12-27T20:00','יום א׳ 27.12, 20:00']]},
+        {title:'אתגר הנטוורקינג, שלושה מפגשים',url:'workshops/networking-challenge.html',dates:[['2027-01-11T09:30','מיום ב׳ 11.1, 09:30']]}
+      ];
+      var now=Date.now(),list=[];
+      events.forEach(function(e){
+        for(var i=0;i<e.dates.length;i++){
+          var t=Date.parse(e.dates[i][0]+':00+02:00');
+          if(t>now){list.push({t:t,when:e.dates[i][1],title:e.title,url:e.url});break;}
+        }
+      });
+      list.sort(function(a,b){return a.t-b.t});
+      var bar=document.getElementById('ev-bar'),item=document.getElementById('ev-item'),play=document.getElementById('ev-play');
+      if(now>Date.parse('2027-01-01T00:00:00+02:00'))document.getElementById('ev-all').hidden=true;
+      if(!list.length){bar.hidden=true;return;}
+      var i=0,timer=null,hover=false,stopped=matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function show(){
+        var e=list[i];
+        item.href=e.url;
+        item.textContent='';
+        var s=document.createElement('span'),b=document.createElement('b');
+        b.textContent=e.when;
+        s.appendChild(b);s.appendChild(document.createTextNode(e.title+' ←'));
+        item.appendChild(s);
+        if(/^https:/.test(e.url)){item.target='_blank';item.rel='noopener';}else{item.removeAttribute('target');item.removeAttribute('rel');}
+        item.classList.remove('fade');
+      }
+      function go(step){i=(i+step+list.length)%list.length;show();}
+      function run(){
+        clearInterval(timer);
+        play.textContent=stopped?'▶︎':'❚❚';
+        play.setAttribute('aria-label',stopped?'הפעלת ההחלפה':'עצירת ההחלפה');
+        if(!stopped&&list.length>1)timer=setInterval(function(){
+          if(hover||document.hidden)return;
+          item.classList.add('fade');
+          setTimeout(function(){go(1)},350);
+        },5000);
+      }
+      document.getElementById('ev-prev').onclick=function(){go(-1);run();};
+      document.getElementById('ev-next').onclick=function(){go(1);run();};
+      play.onclick=function(){stopped=!stopped;run();};
+      bar.addEventListener('mouseenter',function(){hover=true});
+      bar.addEventListener('mouseleave',function(){hover=false});
+      bar.addEventListener('focusin',function(){hover=true});
+      bar.addEventListener('focusout',function(){hover=false});
+      if(list.length<2)document.querySelector('.ev-ctrl').querySelectorAll('button').forEach(function(x){x.hidden=true});
+      show();run();
+    })();
+    </script>
     <a class="dec-link masa-link" href="masa-haneshama/"><b>חדש</b> <span class="long">הרצאה לחוגי בית וארגונים - </span>מסעה של נשמה: לגלות את הייעוד בחיים <span aria-hidden="true">←</span></a>
     </div>
     <div class="hero-grid">
