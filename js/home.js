@@ -1,10 +1,13 @@
-// טאבים של סדנאות בעמוד הבית. מקור האמת היחיד: ה-hash בכתובת (#ws-business / #ws-orgs / #programs).
+// טאבים של סדנאות בעמוד הבית. מקור האמת היחיד: ה-hash בכתובת (#ws-business / #ws-orgs).
 // תומך בכניסה ישירה, לחיצה חוזרת על אותו עוגן, ניווט מהתפריט ומהכרטיסים, מקלדת ו-Back/Forward.
 (function () {
   var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
   var panels = Array.prototype.slice.call(document.querySelectorAll('.tabpanel'));
   if (!tabs.length) return;
   var ids = panels.map(function (p) { return p.id; });
+
+  // התהליכים הקבוצתיים נמצאים בתוך הלשונית של בעלי העסקים; קישורים ל-#programs ממשיכים לעבוד
+  function panelOf(id) { return id === 'programs' ? 'ws-business' : id; }
 
   // מציג פאנל ומסנכרן aria-selected, tabindex והפאנל הגלוי
   function show(id, focusTab) {
@@ -54,17 +57,19 @@
     var u;
     try { u = new URL(a.href, location.href); } catch (x) { return; }
     var id = u.hash.slice(1);
-    if (u.pathname !== location.pathname || ids.indexOf(id) < 0) return;
+    if (u.pathname !== location.pathname || ids.indexOf(panelOf(id)) < 0) return;
     e.preventDefault();
-    select(id, { push: true, scroll: true });
+    show(panelOf(id));
+    setHash(id);
+    scrollToPanel(id);
   });
 
   function fromHash() {
     var id = location.hash.slice(1);
-    if (ids.indexOf(id) >= 0) show(id); else if (!id || location.hash === '#workshops') show(ids[0]);
+    if (ids.indexOf(panelOf(id)) >= 0) show(panelOf(id)); else if (!id || location.hash === '#workshops') show(ids[0]);
   }
   window.addEventListener('hashchange', fromHash);
   window.addEventListener('popstate', fromHash);
 
-  show(ids.indexOf(location.hash.slice(1)) >= 0 ? location.hash.slice(1) : ids[0]);
+  show(ids.indexOf(panelOf(location.hash.slice(1))) >= 0 ? panelOf(location.hash.slice(1)) : ids[0]);
 })();

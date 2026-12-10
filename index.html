@@ -233,6 +233,7 @@
 .feat b{font:700 .98rem/1.35 Rubik,Heebo,sans-serif}
 .feat span{font-size:.85rem;font-weight:700;color:#174A7C}
 @media (max-width:600px){.feat{grid-template-columns:1fr;gap:8px}.feat a{flex-direction:row;align-items:center;border-top-width:1px;border-inline-start:4px solid #F2A31B}}
+.group-h{margin:34px 0 14px;text-align:center;font-size:1.35rem;color:#0D2C4D;scroll-margin-top:90px}
 .contact .upd{position:relative;z-index:0;isolation:isolate;margin:28px auto 0;max-width:900px;border:1px solid rgba(255,255,255,.35)}
 .contact .upd h2{margin-bottom:0;scroll-margin-top:90px}
 .upd-link{display:block;width:fit-content;margin:10px auto 0;padding:8px 18px;border:1px solid #0d2a4d;border-radius:10px;text-align:center;font-size:.9rem;font-weight:700;color:#0d2a4d;text-decoration:none}
@@ -371,7 +372,6 @@
     <div class="tabs" role="tablist" aria-label="קטגוריות סדנאות">
       <button class="tab" role="tab" id="tab-biz" aria-controls="ws-business" aria-selected="true"><svg class="ic sm" aria-hidden="true" focusable="false"><use href="#i-briefcase"/></svg>לבעלי עסקים</button>
       <button class="tab" role="tab" id="tab-org" aria-controls="ws-orgs" aria-selected="false" tabindex="-1"><svg class="ic sm" aria-hidden="true" focusable="false"><use href="#i-building"/></svg>לחברות וארגונים</button>
-      <button class="tab" role="tab" id="tab-prog" aria-controls="programs" aria-selected="false" tabindex="-1"><svg class="ic sm" aria-hidden="true" focusable="false"><use href="#i-layers"/></svg>תהליכים קבוצתיים</button>
     </div>
 
     <div class="tabpanel" id="ws-business" role="tabpanel" aria-labelledby="tab-biz">
@@ -426,20 +426,47 @@
             <div class="meta"><span class="chip">4 מפגשים</span><span class="go">לפרטים ומועדים ←</span></div>
           </div>
         </a>
-        <a class="wcard t1" href="bonim-esek/">
-          <div class="banner"><span class="ring"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-rocket"/></svg></span></div>
-          <div class="body">
-            <h3>בונים עסק</h3>
-            <p>תהליך עסקי קבוצתי של 5 מפגשים</p>
-            <div class="meta"><span class="chip">5 מפגשים</span><span class="go">לפרטים ומועדים ←</span></div>
-          </div>
-        </a>
         <a class="wcard t3" href="workshops/success-principles.html">
           <div class="banner"><span class="ring"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-star"/></svg></span></div>
           <div class="body">
             <h3>עקרונות ההצלחה</h3>
             <p>גישה, ערכים, חזון ופעולה ראשונה</p>
             <div class="meta"><span class="chip">הרצאה / סדנה</span><span class="go">לפרטים ומועדים ←</span></div>
+          </div>
+        </a>
+      </div>
+      <h3 id="programs" class="group-h">תהליכים קבוצתיים</h3>
+      <div class="cards-grid">
+        <a class="wcard t2" href="workshops/key-to-success.html">
+          <div class="banner"><span class="ring"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-key"/></svg></span></div>
+          <div class="body">
+            <h3>המפתח להצלחה</h3>
+            <p>8 מפגשי זום בארבעה שלבים</p>
+            <div class="meta"><span class="chip">קבוצתי · זום</span><span class="go">לפרטים ומועדים ←</span></div>
+          </div>
+        </a>
+        <a class="wcard t3" href="workshops/success-team.html">
+          <div class="banner"><span class="ring"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-trophy"/></svg></span></div>
+          <div class="body">
+            <h3>נבחרת ההצלחה</h3>
+            <p>העצמה והשגת יעדים בקבוצה</p>
+            <div class="meta"><span class="chip">קבוצתי</span><span class="go">לפרטים ומועדים ←</span></div>
+          </div>
+        </a>
+        <a class="wcard t4" href="workshops/challenge-of-challenges.html">
+          <div class="banner"><span class="ring"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-flag"/></svg></span></div>
+          <div class="body">
+            <h3>אתגר האתגרים</h3>
+            <p>5 מפגשי זום לבעלי עסקים</p>
+            <div class="meta"><span class="chip">זום · 5 מפגשים</span><span class="go">לפרטים ומועדים ←</span></div>
+          </div>
+        </a>
+        <a class="wcard t1" href="bonim-esek/">
+          <div class="banner"><span class="ring"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-rocket"/></svg></span></div>
+          <div class="body">
+            <h3>בונים עסק</h3>
+            <p>תהליך עסקי קבוצתי של 5 מפגשים</p>
+            <div class="meta"><span class="chip">5 מפגשים</span><span class="go">לפרטים ומועדים ←</span></div>
           </div>
         </a>
       </div>
@@ -495,44 +522,6 @@
             <h3>יזמות ושיווק ליזמים</h3>
             <p>חזון, שיווק ותמחור ליזמים</p>
             <div class="meta"><span class="chip">קורסים ומכללות</span><span class="go">הצעת מחיר ←</span></div>
-          </div>
-        </a>
-      </div>
-    </div>
-
-    <div class="tabpanel" id="programs" role="tabpanel" aria-labelledby="tab-prog">
-      <span class="panel-h">תהליכים קבוצתיים</span>
-      <div class="cards-grid">
-        <a class="wcard t2" href="workshops/key-to-success.html">
-          <div class="banner"><span class="ring"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-key"/></svg></span></div>
-          <div class="body">
-            <h3>המפתח להצלחה</h3>
-            <p>8 מפגשי זום בארבעה שלבים</p>
-            <div class="meta"><span class="chip">קבוצתי · זום</span><span class="go">לפרטים ומועדים ←</span></div>
-          </div>
-        </a>
-        <a class="wcard t3" href="workshops/success-team.html">
-          <div class="banner"><span class="ring"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-trophy"/></svg></span></div>
-          <div class="body">
-            <h3>נבחרת ההצלחה</h3>
-            <p>העצמה והשגת יעדים בקבוצה</p>
-            <div class="meta"><span class="chip">קבוצתי</span><span class="go">לפרטים ומועדים ←</span></div>
-          </div>
-        </a>
-        <a class="wcard t4" href="workshops/challenge-of-challenges.html">
-          <div class="banner"><span class="ring"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-flag"/></svg></span></div>
-          <div class="body">
-            <h3>אתגר האתגרים</h3>
-            <p>5 מפגשי זום לבעלי עסקים</p>
-            <div class="meta"><span class="chip">זום · 5 מפגשים</span><span class="go">לפרטים ומועדים ←</span></div>
-          </div>
-        </a>
-        <a class="wcard t1" href="bonim-esek/">
-          <div class="banner"><span class="ring"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-rocket"/></svg></span></div>
-          <div class="body">
-            <h3>בונים עסק</h3>
-            <p>תהליך עסקי קבוצתי של 5 מפגשים</p>
-            <div class="meta"><span class="chip">5 מפגשים</span><span class="go">לפרטים ומועדים ←</span></div>
           </div>
         </a>
       </div>
