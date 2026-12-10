@@ -8,7 +8,7 @@
 <script>document.documentElement.classList.add('js');</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Rubik:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Frank+Ruhl+Libre:wght@700;900&family=Rubik:wght@500;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/home.css">
@@ -53,8 +53,9 @@
 <meta name="google-site-verification" content="Dux7BR35olUo_3-gzDbZvf1eO-_UP3wNQoddJhYoPdo">
 <style>.hero-grid h1{font-size:clamp(2.3rem,4.8vw,3.6rem)}@media(min-width:700px){h1 .h-phrase{display:inline-block}}</style>
 <style>footer,footer span,footer a{color:#fff}</style>
+<link rel="stylesheet" href="css/home-v2.css">
 </head>
-<body id="top">
+<body id="top" class="v2">
 <a class="skip" href="#main">דילוג לתוכן הראשי</a>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
   <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0116 0"/></symbol>
@@ -150,6 +151,24 @@
 <!-- ================= Hero ================= -->
 <section class="hero">
   <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">מאמן עסקי · מאמן מנטלי · קבלה ורוחניות</div>
+        <h1>עסק, תודעה ונשמה <span>בתהליך אחד</span></h1>
+        <p class="lead">אני קובי חיון. אני מלווה בעלי עסקים ומנהלים בתהליך שמחבר תוכנית עסקית, חוסן מנטלי ועומק רוחני, כדי שההצלחה תחזיק לאורך זמן.</p>
+        <div class="hero-cta">
+          <a class="btn btn-sun" href="https://calendly.com/hayonkoby/meetmefaceorzoom" target="_blank" rel="noopener">לשיחת היכרות ללא עלות</a>
+          <button class="btn btn-ghost" type="button" onclick="var b=document.getElementById('kc-btn');if(b)b.click()">טעימה מאימון עם סבא ג'פטו</button>
+        </div>
+        <ul class="trust" aria-label="ניסיון">
+          <li>מאמן ויועץ עסקי מאז 2008</li>
+          <li>קצין לשעבר בחיל האוויר</li>
+          <li>ליווי סוכנויות השותפות של גוגל ישראל</li>
+        </ul>
+        <p class="quick">סדנאות:<a href="workshops/linkedin-for-business.html">לינקדאין לעסקים</a><a href="workshops/ai-foundations.html">יסודות הבינה המלאכותית</a><a href="workshops/claude-code-for-business.html">קלוד קוד לעסקים</a></p>
+      </div>
+      <img class="face" src="images/koby.jpg" alt="קובי חיון" width="340" height="425">
+    </div>
     <div class="top-links">
     <div class="ev-bar" id="ev-bar" role="region" aria-label="ההרצאות והסדנאות הקרובות">
       <span class="ev-tag">האירועים הבאים שלנו</span>
@@ -217,144 +236,78 @@
       show();run();
     })();
     </script>
-    <a class="dec-link masa-link" href="masa-haneshama/"><b>חדש</b> <span class="long">הרצאה לחוגי בית וארגונים - </span>מסעה של נשמה: לגלות את הייעוד בחיים <span aria-hidden="true">←</span></a>
-<style>
-.upd{background:var(--navy-deep);color:#fff;border-radius:10px;padding:8px 14px;margin-top:8px;display:grid;grid-template-columns:auto 1fr;align-items:center;column-gap:12px}
-.upd h2{margin:0;font:800 .95rem/1.35 var(--head);color:#fff;text-align:start;max-width:15em}
-.upd .upd-box{display:flex;justify-content:center;min-width:0;min-height:36px}
-.upd p{grid-column:1/-1;margin:4px 0 0;font-size:.72rem;line-height:1.4;opacity:.88;text-align:center}
-.upd a{color:#fff;text-decoration:underline}
-.proof{list-style:none;margin:36px 0 0;padding:18px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;border-block:1px solid #cfdced;text-align:center;color:#5A6B7E;font-size:.92rem}
-.proof b{display:block;color:#0D2C4D;font:800 1.35rem/1.3 Rubik,Heebo,sans-serif}
-@media (max-width:700px){.proof{grid-template-columns:1fr 1fr}.proof b{font-size:1.15rem}}
-.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
-.feat a{display:flex;flex-direction:column;justify-content:space-between;gap:6px;padding:12px;background:#fff;border:1px solid #cfdced;border-top:4px solid #F2A31B;border-radius:12px;text-decoration:none;color:#0D2C4D;line-height:1.35}
-.feat a:hover,.feat a:focus-visible{border-color:#174A7C;border-top-color:#F2A31B}
-.feat b{font:700 .98rem/1.35 Rubik,Heebo,sans-serif}
-.feat span{font-size:.85rem;font-weight:700;color:#174A7C}
-@media (max-width:600px){.feat{grid-template-columns:1fr;gap:8px}.feat a{flex-direction:row;align-items:center;border-top-width:1px;border-inline-start:4px solid #F2A31B}}
-.group-h{margin:34px 0 14px;text-align:center;font-size:1.35rem;color:#0D2C4D;scroll-margin-top:90px}
-.contact .upd{position:relative;z-index:0;isolation:isolate;margin:28px auto 0;max-width:900px;border:1px solid rgba(255,255,255,.35)}
-.contact .upd h2{margin-bottom:0;scroll-margin-top:90px}
-.upd-link{display:block;width:fit-content;margin:10px auto 0;padding:8px 18px;border:1px solid #0d2a4d;border-radius:10px;text-align:center;font-size:.9rem;font-weight:700;color:#0d2a4d;text-decoration:none}
-#updBox#updBox#updBox *{margin:0!important;padding:0!important;min-height:0!important;left:auto!important;right:auto!important;top:auto!important}
-.upd .upd-box>*,#updBox#updBox#updBox .RMFORM,#updBox#updBox#updBox #content,#updBox#updBox#updBox .bodyarea_multyelements,#updBox#updBox#updBox .inner_bodyarea_multyelements,#updBox#updBox#updBox .multyinner,#updBox#updBox#updBox .multyelements,#updBox#updBox#updBox .name_serial-form_container,#updBox#updBox#updBox form,#updBox#updBox#updBox .multyfields,#updBox#updBox#updBox .inner_multyfields{width:100%!important;max-width:100%!important;height:auto!important;box-sizing:border-box!important}
-#updBox#updBox#updBox .ravxx_backgroundSpace{display:none!important}
-#updBox#updBox#updBox form{display:flex!important;flex-direction:row!important;align-items:center!important;gap:6px!important}
-#updBox#updBox#updBox .multyfields{flex:1 1 auto!important}
-#updBox#updBox#updBox .inner_multyfields{display:flex!important;flex-direction:row!important;gap:6px!important}
-#updBox#updBox#updBox .multyfield{flex:1 1 0!important;width:auto!important;height:36px!important}
-#updBox#updBox#updBox .multyfield .field{height:36px!important;width:100%!important}
-#updBox#updBox#updBox .multyfield input{width:100%!important;height:36px!important;font-size:15px!important;padding:0 10px!important;box-sizing:border-box!important}
-#updBox#updBox#updBox .submitbuttonbox,#updBox#updBox#updBox .submitButtonContainer_wrapper,#updBox#updBox#updBox a.submitButton,#updBox#updBox#updBox button.submitButton{width:100px!important;height:36px!important;font-size:15px!important;line-height:36px!important;flex:none!important}
-#updBox#updBox#updBox a.submitButton,#updBox#updBox#updBox button.submitButton{background:var(--sun)!important;color:var(--navy-deep)!important;font-family:var(--head)!important;border-radius:6px!important}
-@media (max-width:820px){
-.upd{grid-template-columns:1fr;padding:10px 12px;row-gap:8px}
-.upd h2{text-align:center;max-width:none}
-#updBox#updBox#updBox form,#updBox#updBox#updBox .inner_multyfields{flex-direction:column!important;align-items:stretch!important}
-#updBox#updBox#updBox .multyfield{width:100%!important;flex:none!important}
-#updBox#updBox#updBox .submitbuttonbox,#updBox#updBox#updBox .submitButtonContainer_wrapper,#updBox#updBox#updBox a.submitButton,#updBox#updBox#updBox button.submitButton{width:100%!important}
-}
-</style>
-<div class="upd" role="region" aria-labelledby="upd-h">
-  <h2 id="upd-h">עדכונים על הרצאות וסדנאות</h2>
-  <div class="upd-box" id="updBox"><script type="text/javascript" src="https://form2.ravpage.co.il/2ce631983688cf9fea4054659948c2d36B1A873E" charset="UTF-8"></script></div>
-  <p>בשליחת הטופס אני מאשר/ת לקבל מקובי חיון עדכונים ודברי פרסום על הרצאות וסדנאות. אפשר להסיר את ההרשמה בכל עת. <a href="privacy.html">מדיניות הפרטיות</a></p>
-</div>
-    </div>
-    <div class="hero-grid">
-      <div>
-        <div class="eyebrow">אימון עסקי · ליווי מנהלים · סדנאות</div>
-        <h1>מחזון משמעותי <em class="h-phrase">לתוצאות&nbsp;בשטח</em></h1>
-        <p class="lead">אני קובי חיון, מאמן עסקי ואישי. אני מלווה בעלי עסקים ומנהלים בדרך מחזון לתוצאות: מטרות, תוכנית פעולה ובקרה. לצד הליווי, סדנאות והרצאות בלינקדאין, בבינה מלאכותית ובהתפתחות אישית.</p>
-        <div class="hero-cta">
-          <a class="btn btn-sun" href="https://calendly.com/hayonkoby/meetmefaceorzoom" target="_blank" rel="noopener">לשיחת היכרות</a>
-          <a class="btn btn-ghost" href="#coaching">לאימון ולליווי העסקי</a>
-        </div>
-        <nav class="feat" aria-label="סדנאות מובילות">
-          <a href="workshops/linkedin-for-business.html"><b>לינקדאין לעסקים</b><span>לפרטים ←</span></a>
-          <a href="workshops/ai-foundations.html"><b>יסודות הבינה המלאכותית</b><span>לפרטים ←</span></a>
-          <a href="workshops/claude-code-for-business.html"><b>קלוד קוד לעסקים</b><span>לפרטים ←</span></a>
-        </nav>
-      </div>
-      <div class="portrait-wrap">
-        <img class="portrait" src="images/koby.jpg" alt="קובי חיון" width="360" height="360">
-        <span class="badge b1"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-award"/></svg>מאמן מאז 2008</span>
-        <span class="badge b2"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-linkedin"/></svg>23,000+ עוקבים</span>
-        <span class="badge b3"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-globe"/></svg>זום ופרונטלי</span>
-      </div>
-    </div>
-
-    <ul class="proof" aria-label="ניסיון">
-      <li><b>2008</b>מאמן ויועץ עסקי מאז</li>
-      <li><b>חיל האוויר</b>קצין לשעבר</li>
-      <li><b>עשרות</b>חברות וארגונים בליווי</li>
-      <li><b>גוגל ישראל</b>ליווי סוכנויות השותפות</li>
-    </ul>
-
-    <!-- כניסות לפי קהל -->
-    <div class="audiences" id="who">
-      <div class="aud a2">
-        <span class="tile"><svg class="ic lg" aria-hidden="true" focusable="false"><use href="#i-briefcase"/></svg></span>
-        <div class="who">יש לי עסק</div>
-        <p>רוצה לצמוח, להשיג לקוחות ולבנות עסק יציב.</p>
-        <a class="go" href="coaching/business-coaching.html">ליווי עסקי</a>
-        <a class="go" href="#ws-business" style="margin-top:0;padding-top:0">סדנאות לעסקים</a>
-      </div>
-      <a class="aud a1" href="coaching/personal-coaching.html">
-        <span class="tile"><svg class="ic lg" aria-hidden="true" focusable="false"><use href="#i-user"/></svg></span>
-        <div class="who">אני פרטי</div>
-        <p>רוצה להתקדם בחיים, בקריירה ובהגשמה האישית.</p>
-        <span class="go">אימון אישי</span>
-      </a>
-      <a class="aud a3" href="#ws-orgs">
-        <span class="tile"><svg class="ic lg" aria-hidden="true" focusable="false"><use href="#i-building"/></svg></span>
-        <div class="who">אני מייצג ארגון</div>
-        <p>מחפש סדנה או ליווי לצוות, למנהלים ולארגון.</p>
-        <span class="go">סדנאות וליווי לארגונים</span>
-      </a>
-      <a class="aud a4" href="masa-haneshama/">
-        <span class="tile"><svg class="ic lg" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/></svg></span>
-        <div class="who">מסעה של נשמה</div>
-        <p>הרצאה לחוגי בית ולארגונים: לגלות את הייעוד בחיים.</p>
-        <span class="go">לפרטים על ההרצאה</span>
-      </a>
     </div>
   </div>
 </section>
 
-<!-- ================= ליווי ================= -->
-<section id="coaching" class="band">
+<section id="signs">
+  <div class="wrap">
+    <div class="sec-head center"><h2>זה בשבילכם אם</h2></div>
+    <ul class="signs">
+      <li>אתם עובדים המון, והתוצאות לא משקפות את ההשקעה</li>
+      <li>אתם עסוקים בכיבוי שריפות במקום בפיתוח העסק</li>
+      <li>אתם יודעים מה צריך לעשות, ובכל זאת לא עושים</li>
+    </ul>
+  </div>
+</section>
+
+<section class="soft" id="who">
   <div class="wrap">
     <div class="sec-head center">
-      <div class="eyebrow">לבעלי עסקים ולמנהלים</div>
-      <h2>אימון וליווי עסקי</h2>
-      <p>ליווי לאורך זמן לעסק ולארגון, וגם אימון אישי לפרטיים.</p>
+      <div class="eyebrow">מה מיוחד בליווי</div>
+      <h2>שלושה עולמות שעובדים יחד</h2>
     </div>
-    <div class="coach-grid">
-      <article class="ccard" id="coach-business" style="--ga:var(--t3a);--gb:var(--t3b)">
-        <span class="tile"><svg class="ic lg" aria-hidden="true" focusable="false"><use href="#i-briefcase"/></svg></span>
-        <span class="tag">לבעלי עסקים</span>
+    <div class="dims">
+      <div class="dim">
+        <small>העולם העסקי: מה עושים</small>
         <h3>אימון עסקי</h3>
-        <p>ליווי שוטף לבעל עסק: מחזון ויעדים, דרך תשתית עסקית, ועד הרחבת הפעילות.</p>
-        <a class="more" href="coaching/business-coaching.html">לפרטים ←</a>
-        <a class="more" href="coaching/business-consulting-rishon.html" style="margin-top:0">ייעוץ עסקי בראשון לציון ←</a>
-      </article>
-      <article class="ccard" id="coach-org" style="--ga:var(--t1a);--gb:var(--t1b)">
-        <span class="tile"><svg class="ic lg" aria-hidden="true" focusable="false"><use href="#i-users"/></svg></span>
-        <span class="tag">לחברות וארגונים</span>
-        <h3>ליווי ארגוני ומנהלים</h3>
-        <p>ליווי מנהלים, צוותי מכירות והנהלות: ממנהל למנהיג, תוכנית הצלחה וליווי לאורך זמן.</p>
-        <a class="more" href="coaching/org-leadership-coaching.html">לפרטים ←</a>
-      </article>
-      <article class="ccard" id="coach-personal" style="--ga:var(--t2a);--gb:var(--t2b)">
-        <span class="tile"><svg class="ic lg" aria-hidden="true" focusable="false"><use href="#i-heart"/></svg></span>
-        <span class="tag">לפרטיים</span>
-        <h3>אימון אישי</h3>
-        <p>תהליך אימון אחד על אחד להבהרת כיוון, הצבת מטרות ויציאה לדרך. שיחת היכרות ללא עלות.</p>
-        <a class="more" href="coaching/personal-coaching.html">לפרטים ←</a>
-      </article>
+        <p>חזון ויעדים, תוכנית פעולה, שיווק, תמחור ובקרה. החלטות שהופכות לביצוע.</p>
+        <a href="coaching/business-coaching.html">לאימון העסקי ←</a>
+      </div>
+      <div class="dim">
+        <small>העולם המנטלי: איך חושבים</small>
+        <h3>אימון מנטלי</h3>
+        <p>גישה, אמונות מגבילות, הרגלים ופחדים. מה שעוצר אתכם גם כשאתם יודעים מה צריך לעשות.</p>
+        <a href="coaching/personal-coaching.html">לאימון האישי והמנטלי ←</a>
+      </div>
+      <div class="dim">
+        <small>העולם הרוחני: בשביל מה</small>
+        <h3>קבלה ורוחניות</h3>
+        <p>משמעות, ייעוד וחיבור בין הנשמה לעשייה. עומק שאפשר לשלב בתהליך, לפי בחירתכם.</p>
+        <a href="masa-haneshama/">למסעה של נשמה ←</a>
+      </div>
     </div>
+    <p class="joint">תוכנית בלי שינוי בראש נתקעת בהרגלים הישנים. ושינוי בלי משמעות קשה להחזיק לאורך זמן.</p>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="eyebrow">איך זה עובד</div>
+      <h2>מהמצב הקיים אל תמונת הניצחון</h2>
+    </div>
+    <ol class="steps">
+      <li><b>רואים את המציאות</b>איפה אתם עומדים היום, בלי לייפות ובלי להקטין.</li>
+      <li><b>מציירים את תמונת הניצחון</b>מה בדיוק אתם רוצים לראות בעסק ובחיים, ולמה.</li>
+      <li><b>פורצים בתודעה</b>מזהים את מה שמגביל, ובונים גישה והרגלים שמקדמים.</li>
+      <li><b>פועלים, עם שותף</b>תוכנית פעולה, צעדים ולוחות זמנים, ומעקב שמחזיק אתכם במילה.</li>
+    </ol>
+    <div class="center-cta"><a class="btn btn-sun" href="https://calendly.com/hayonkoby/meetmefaceorzoom" target="_blank" rel="noopener">לשיחת היכרות ללא עלות</a></div>
+  </div>
+</section>
+
+<section class="soft" id="coaching">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="eyebrow">ליווי לאורך זמן</div>
+      <h2>איזה ליווי מתאים לכם</h2>
+    </div>
+    <ul class="paths">
+      <li><a href="coaching/business-coaching.html"><b>בעלי עסקים</b><span>ליווי שוטף: מחזון ויעדים, דרך תשתית עסקית, ועד הרחבת הפעילות.</span><i>אימון עסקי ←</i></a></li>
+      <li><a href="coaching/org-leadership-coaching.html"><b>מנהלים וארגונים</b><span>ליווי מנהלים, צוותי מכירות והנהלות: ממנהל למנהיג.</span><i>ליווי ארגוני ←</i></a></li>
+      <li><a href="coaching/personal-coaching.html"><b>פרטיים</b><span>אימון אחד על אחד להבהרת כיוון, הצבת מטרות ויציאה לדרך.</span><i>אימון אישי ←</i></a></li>
+    </ul>
   </div>
 </section>
 
@@ -363,7 +316,7 @@
   <div class="wrap">
     <div class="sec-head center">
       <div class="eyebrow">סדנאות ותהליכים</div>
-      <h2>מה תרצו לקדם?</h2>
+      <h2>סדנאות והרצאות</h2>
       <p>סדנאות, הרצאות ותהליכים קבוצתיים, לפי קהל.</p>
     </div>
 
@@ -533,24 +486,21 @@
 <section id="testimonials">
   <div class="wrap">
     <div class="sec-head center">
-      <div class="eyebrow">מה אומרים משתתפים</div>
+      <div class="eyebrow">מה אומרים על האימון</div>
       <h2>המלצות</h2>
     </div>
     <div class="hq-grid">
-      <figure class="hq t1">
-        <svg class="ic qi" aria-hidden="true" focusable="false"><use href="#i-quote"/></svg>
-        <blockquote>ההרצאה הייתה מרתקת, פותחת מחשבה ומניעה לתזוזה. יצאתי עם דף מלא משפטים מקדמים ופעולות לביצוע.</blockquote>
-        <figcaption class="who-q"><span class="av" aria-hidden="true">ח</span><div><strong>חלי לוי</strong><span>כתיבה שיווקית אפקטיבית</span></div></figcaption>
+      <figure class="hq">
+        <blockquote>קובי מדהים! חובה לכל עסק, ולכל אדם שרוצה להתפתח אישית או מרגיש תקוע לקחת את שירותיו של קובי. תודה על הכל!</blockquote>
+        <figcaption class="who-q"><div><strong>Eliezer Arama</strong><span>ביקורת בגוגל</span></div></figcaption>
       </figure>
-      <figure class="hq t3">
-        <svg class="ic qi" aria-hidden="true" focusable="false"><use href="#i-quote"/></svg>
-        <blockquote>קובי כרגיל נותן ערך רב, מעביר מסרים ברהיטות. שווה לשמוע תמיד.</blockquote>
-        <figcaption class="who-q"><span class="av" aria-hidden="true">ר</span><div><strong>ראובן ליבנה</strong><span>בינה מלאכותית AI</span></div></figcaption>
+      <figure class="hq">
+        <blockquote>את קובי הכרתי לפני כשנה, אדם עם לב ענק של נתינה. מקצוען ומדויק בכל הכלים שהוא מגיש למאומנים שלו ובכלל. אדם שנותן השראה. ממליצה להכיר אותו.</blockquote>
+        <figcaption class="who-q"><div><strong>רחלי אשל ארנון</strong><span>ביקורת בגוגל</span></div></figcaption>
       </figure>
-      <figure class="hq t2">
-        <svg class="ic qi" aria-hidden="true" focusable="false"><use href="#i-quote"/></svg>
-        <blockquote>הרצאה עניינית, ממוקדת, מקצועית ופרקטית. ממליצה מאוד.</blockquote>
-        <figcaption class="who-q"><span class="av" aria-hidden="true">מ</span><div><strong>מיכל שטרית</strong><span>MS Photography</span></div></figcaption>
+      <figure class="hq">
+        <blockquote>מאמן ויועץ מצויין. מקשיב, מבין את התמונה הגדולה, ומביא לשולחן רעיונות מצויינים</blockquote>
+        <figcaption class="who-q"><div><strong>Uri Aroch</strong><span>ביקורת בגוגל</span></div></figcaption>
       </figure>
     </div>
     <div class="center-cta"><a class="btn btn-ghost" href="testimonials.html">לכל ההמלצות</a></div>
@@ -602,6 +552,11 @@
       <a class="btn btn-ghost" href="tel:0524443503"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-phone"/></svg>052-4443503</a>
       <a class="btn btn-ghost" href="contact.html"><svg class="ic " aria-hidden="true" focusable="false"><use href="#i-mail"/></svg>כל דרכי הקשר</a>
     </div>
+<div class="upd" role="region" aria-labelledby="upd-h">
+  <h2 id="upd-h">עדכונים על הרצאות וסדנאות</h2>
+  <div class="upd-box" id="updBox"><script type="text/javascript" src="https://form2.ravpage.co.il/2ce631983688cf9fea4054659948c2d36B1A873E" charset="UTF-8"></script></div>
+  <p>בשליחת הטופס אני מאשר/ת לקבל מקובי חיון עדכונים ודברי פרסום על הרצאות וסדנאות. אפשר להסיר את ההרשמה בכל עת. <a href="privacy.html">מדיניות הפרטיות</a></p>
+</div>
   </div>
 </section>
 </main>
@@ -616,16 +571,7 @@
   </div>
 </footer>
 
-<script>
-/* טופס העדכונים עובר לאזור "צור קשר" שבתחתית העמוד */
-{
-  var upd = document.querySelector(".upd"), contact = document.querySelector("#contact .wrap");
-  if (upd && contact) var link = document.createElement("a");
-    link.className = "upd-link"; link.href = "#upd-h"; link.textContent = "לקבלת עדכונים על הרצאות וסדנאות ↓";
-    upd.parentNode.insertBefore(link, upd);
-    contact.appendChild(upd);
-}
-</script>
+
 <script src="js/track.js" defer></script>
 <script src="js/main.js"></script>
 <script src="js/home.js"></script>
