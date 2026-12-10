@@ -1106,7 +1106,7 @@ input[type=range]:active::-webkit-slider-thumb{transform:scale(1.15)}
       cb.disabled=true;cs.className='cstatus';cs.textContent='שולח…';
       fetch('https://formsubmit.co/ajax/koby@kobycoach.co.il',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(data)})
         .then(function(r){return r.json().then(function(j){if(!r.ok||j.success===false||j.success==='false')throw new Error(j.message||'err');return j})})
-        .then(function(){cf.reset();cs.className='cstatus ok';cs.textContent='ההודעה נשלחה, תודה! אחזור אליכם בהקדם.'})
+        .then(function(){if (window.gtag) gtag('event', 'generate_lead', { page_path: location.pathname });cf.reset();cs.className='cstatus ok';cs.textContent='ההודעה נשלחה, תודה! אחזור אליכם בהקדם.'})
         .catch(function(){cs.className='cstatus bad';cs.innerHTML='השליחה לא הצליחה. אפשר לכתוב ישירות ל-<a href="mailto:koby@kobycoach.co.il">koby@kobycoach.co.il</a>'})
         .then(function(){cb.disabled=false});
     });

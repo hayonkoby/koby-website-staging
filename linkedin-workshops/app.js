@@ -85,7 +85,7 @@
     };
     select.addEventListener('change', function () { sync(); track('workshop_selected', { workshop_type: select.value }); });
     form.addEventListener('focusin', function () { track('form_started'); });
-    form.addEventListener('submit', function () { track('form_submitted', { workshop_type: select.value }); });
+    form.addEventListener('submit', function () { track('form_submitted', { workshop_type: select.value }); if (window.gtag) gtag('event', 'generate_lead', { page_path: location.pathname }); });
     window.addEventListener('pageshow', sync);
     sync();
   }

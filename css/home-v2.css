@@ -86,3 +86,9 @@
 .v2 .signs li{font-size:1.15rem}
 .v2 .family{margin:34px 0 30px}.v2 .family img{display:block;width:100%;height:auto;border-radius:6px}.v2 .family figcaption{margin-top:14px;font:700 1.4rem/1.5 var(--serif);color:var(--navy-deep)}
 .v2 .about .family img{width:100%;height:auto;max-width:640px;margin:0 auto;aspect-ratio:auto;object-fit:contain;box-shadow:none;border:0}
+.v2 .hbtn{display:none}
+@media (max-width:900px){.v2 .hbtn{display:inline-flex;align-items:center;min-height:36px;margin-inline-start:auto;margin-inline-end:8px;padding:0 12px;border-radius:6px;background:var(--sun);color:var(--navy-deep);font-weight:700;font-size:.85rem;text-decoration:none;white-space:nowrap;position:relative;z-index:2}.v2 .hbtn+.burger{position:relative;z-index:2}}
+.v2:not(.scrolled) #kc-btn,.v2:not(.scrolled) .kc-wa{visibility:hidden;opacity:0}
+.v2 #kc-btn,.v2 .kc-wa{transition:opacity .2s}
+.v2 #updBox#updBox input:focus{outline:3px solid #f3a21c!important;outline-offset:1px}
+.v2 #updBox#updBox input{font-size:16px!important}

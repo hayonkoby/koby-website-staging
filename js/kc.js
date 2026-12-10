@@ -23,7 +23,6 @@
       var h = a.href, name = /wa\.me|whatsapp\.com/.test(h) ? 'click_whatsapp' : /^tel:/.test(h) ? 'click_phone' : /^mailto:/.test(h) ? 'click_email' : /cardcom/.test(h) ? 'click_payment_link' : /calendly\.com/.test(h) ? 'click_calendar' : '';
       if (name) gtag('event', name, { page_path: location.pathname, link_text: (a.textContent || '').trim().slice(0, 80) });
     }, true);
-    document.addEventListener('submit', function () { gtag('event', 'generate_lead', { page_path: location.pathname }); }, true);
     }
   }
 

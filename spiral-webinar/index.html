@@ -816,6 +816,7 @@ sound.addEventListener("click", () => {
     });
     const data = await res.json();
     if (!res.ok || String(data.success) !== "true") throw new Error(data.message);
+    if (window.gtag) gtag('event', 'generate_lead', { page_path: location.pathname });
 
     /* קישור להוספה ליומן. משך משוער של שעה, לצורך חסימת הזמן בלבד */
     $(p + "calRow").hidden = !chosen.dataset.start;

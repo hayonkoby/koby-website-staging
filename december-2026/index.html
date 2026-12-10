@@ -599,6 +599,12 @@ h1, h2, h3 { text-wrap: balance; }
       <span class="social-links" style="display:block;width:100%;flex-basis:100%;grid-column:1/-1;text-align:center;padding-bottom:clamp(0px,(600px - 100vw) * 100,72px)"><a href="https://www.linkedin.com/in/hayonkoby/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;display:inline-block;padding:4px 0">לינקדאין</a> · <a href="https://www.facebook.com/kobycoach" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;display:inline-block;padding:4px 0">פייסבוק עסקי</a> · <a href="https://www.facebook.com/y.qb.ys.wr/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;display:inline-block;padding:4px 0">פייסבוק: תקשור קבלי</a></span>
   </div>
   </footer>
+<script>/* מועד וובינר שעבר מוסתר מעצמו */
+document.querySelectorAll('.event-spiral .event-facts time[datetime*="T"]').forEach(function(t){
+  if(new Date(t.getAttribute('datetime'))>new Date())return;
+  var n=t.nextSibling;t.remove();
+  while(n&&n.nodeName!=='TIME'){var next=n.nextSibling,br=n.nodeName==='BR';n.remove();n=next;if(br)break;if(n&&n.nodeName==='TIME')break}
+});</script>
 <script src="/js/kc.js" defer></script>
 </body>
 </html>
