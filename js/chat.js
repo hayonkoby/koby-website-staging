@@ -51,7 +51,7 @@
   // קישורים נבנים כאלמנטים (בלי innerHTML), ורק לכתובות המוכרות
   function render(el, text) {
     el.textContent = "";
-    text.split(/(https:\/\/(?:kobycoach\.co\.il|calendly\.com\/hayonkoby|wa\.me\/972524443503|bizlive\.co\.il\/event)[\w\-\/.#?=]*)/).forEach(function (part, i) {
+    text.split(/(https:\/\/(?:kobycoach\.co\.il|calendly\.com\/hayonkoby|wa\.me\/972524443503|bizlive\.co\.il\/event)(?:[\w\-\/.#?=]*[\w\-\/#=])?)/).forEach(function (part, i) {
       if (i % 2) {
         var url = part.replace(/[.]+$/, ""), a = document.createElement("a");
         a.href = url; a.dir = "ltr"; a.textContent = url.replace("https://", ""); a.target = "_blank"; a.rel = "noopener";
