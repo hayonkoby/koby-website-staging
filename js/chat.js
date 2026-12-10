@@ -2,6 +2,9 @@
 (function () {
   var API = (document.currentScript && document.currentScript.dataset.api) || "https://kobycoach-chat.vercel.app/api/chat";
   var history = [], busy = false;
+  var STORE = "kc-chat-v1"; // השיחה נשמרת רק בדפדפן של המבקר
+  try { history = JSON.parse(localStorage.getItem(STORE)) || []; } catch (e) {}
+  function save() { try { localStorage.setItem(STORE, JSON.stringify(history)); } catch (e) {} }
   var FACE = '<svg viewBox="0 0 64 64" aria-hidden="true" focusable="false">'
     + '<circle cx="32" cy="32" r="32" fill="#cfe3f7"/>'
     + '<path d="M10 64c2-11 11-15 22-15s20 4 22 15z" fill="#8a5a2b"/><path d="M26 50l6 8 6-8-6-2z" fill="#fff"/>'
@@ -24,7 +27,8 @@
     + "#kc-box[hidden]{display:none}#kc-head{display:flex;align-items:center;gap:10px;padding:10px 12px;background:#0d2a4d;color:#fff;font-weight:700;line-height:1.35}#kc-head svg{width:46px;height:46px;flex:none;border-radius:50%;border:2px solid #f3a21c}#kc-head span{flex:1}#kc-head small{display:block;font-weight:400;font-size:.75rem;opacity:.85}"
     + "#kc-x{background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer;padding:4px 8px}#kc-log{flex:1;overflow-y:auto;padding:12px;background:#eef4fb}"
     + ".kc-m{max-width:85%;margin:0 0 8px;margin-left:auto;padding:8px 12px;border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere;background:#fff}.kc-u{background:#f3a21c;margin-left:0;margin-right:auto}.kc-m a{color:#14508c}"
-    + "#kc-form{display:flex;gap:6px;padding:8px;margin:0;border-top:1px solid #dde6f0}#kc-in{flex:1;min-width:0;border:1px solid #c5d3e3;border-radius:8px;padding:9px 10px;font:inherit;font-size:16px}#kc-send{border:0;border-radius:8px;background:#f3a21c;color:#0d2a4d;font:700 .95rem Rubik,sans-serif;padding:0 14px;cursor:pointer}"
+    + "#kc-form{display:flex;gap:6px;padding:8px;margin:0;border-top:1px solid #dde6f0}#kc-in{resize:none;flex:1;min-width:0;border:1px solid #c5d3e3;border-radius:8px;padding:9px 10px;font:inherit;font-size:16px}#kc-send{border:0;border-radius:8px;background:#f3a21c;color:#0d2a4d;font:700 .95rem Rubik,sans-serif;padding:0 14px;cursor:pointer}"
+    + "#kc-copy,#kc-clear{background:none;border:1px solid rgba(255,255,255,.45);border-radius:6px;color:#fff;font:inherit;font-size:.72rem;font-weight:400;cursor:pointer;padding:3px 7px}"
     + "#kc-note{padding:0 10px 8px;font-size:.7rem;color:#5b6b80;text-align:center}"
     + "@media (max-width:600px){#kc-btn.kc-mini span{display:none}#kc-box{left:8px;right:8px;width:auto;max-width:none;bottom:8px;height:calc(100vh - 16px);height:calc(100dvh - 16px)}#kc-btn svg{width:58px;height:58px}#kc-btn span{max-width:140px;font-size:.76rem}}"
     + "@media (prefers-reduced-motion:reduce){#kc-btn svg{transition:none}}@media print{#kc-btn,#kc-box{display:none}}";
@@ -35,9 +39,9 @@
   window.addEventListener("scroll", function () { btn.classList.add("kc-mini"); }, { once: true, passive: true }); btn.setAttribute("aria-expanded", "false");
   var box = document.createElement("div");
   box.id = "kc-box"; box.hidden = true; box.setAttribute("role", "dialog"); box.setAttribute("aria-label", TITLE);
-  box.innerHTML = '<div id="kc-head">' + FACE + '<span>' + TITLE + '<small>בינה מלאכותית, לא קובי עצמו</small></span><button id="kc-x" type="button" aria-label="סגירה">×</button></div>'
-    + '<div id="kc-log" aria-live="polite"></div><form id="kc-form"><input id="kc-in" maxlength="600" autocomplete="off" aria-label="ההודעה שלכם" placeholder="מה תרצו לדעת?"><button id="kc-send">שליחה</button></form>'
-    + '<div id="kc-note">תשובות AI עלולות לטעות. אל תשתפו מידע רגיש. <a href="https://kobycoach.co.il/privacy.html">פרטיות</a></div>';
+  box.innerHTML = '<div id="kc-head">' + FACE + '<span>' + TITLE + '<small>סבא ג\'פטו, בינה מלאכותית</small></span><button id="kc-copy" type="button">העתקה</button><button id="kc-clear" type="button">מחיקה</button><button id="kc-x" type="button" aria-label="סגירה">×</button></div>'
+    + '<div id="kc-log" aria-live="polite"></div><form id="kc-form"><textarea id="kc-in" rows="2" maxlength="2000" autocomplete="off" aria-label="ההודעה שלכם" placeholder="כתבו כאן…"></textarea><button id="kc-send">שליחה</button></form>'
+    + '<div id="kc-note">קובי לא רואה את השיחה. זה אימון ולא טיפול, ו-AI עלול לטעות. <a href="https://kobycoach.co.il/privacy.html">פרטיות</a></div>';
   document.body.appendChild(box); document.body.appendChild(btn);
   // כשכפתור הווטסאפ מוגבה בעמוד, גם כפתור הצ'אט עולה מעליו
   if (document.querySelector(".kc-wa.kc-up")) btn.className = "kc-up";
@@ -58,25 +62,40 @@
     var el = document.createElement("div"); el.className = "kc-m" + (mine ? " kc-u" : ""); render(el, text);
     log.appendChild(el); log.scrollTop = log.scrollHeight; return el;
   }
+  function greet() {
+    add("שלום, אני סבא ג'פטו, העוזר המלאכותי של קובי חיון. קובי לימד אותי לחשוב כמוהו.\n\nכל מה שתכתבו לי דיסקרטי: קובי לא רואה את זה.\n\nאפשר לקבל ממני הכוונה: להבין איזה שירות, סדנה או הרצאה מתאימים לכם, ולמצוא מידע באתר, כמו מועדים, מחירים ודרכי יצירת קשר.\n\nואפשר גם לקבל טעימה מאימון אישי או עסקי בשיטה של קובי. פשוט כתבו לי \"אני רוצה טעימה מאימון\", או ספרו מה מעסיק אתכם.\n\nאז במה אוכל לעזור?");
+    history.forEach(function (m) { add(m.content, m.role === "user"); });
+    if (!history.length) log.scrollTop = 0;
+  }
   function toggle(open) {
     box.hidden = !open; btn.setAttribute("aria-expanded", String(open));
-    if (open) { if (!log.children.length) add("שלום, אני העוזר הדיגיטלי של קובי. אפשר לשאול אותי על קובי, על אימון, סדנאות והרצאות."); input.focus(); } else btn.focus();
+    if (open) { if (!log.children.length) greet(); input.focus(); } else btn.focus();
   }
   btn.addEventListener("click", function () { toggle(box.hidden); });
   box.querySelector("#kc-x").addEventListener("click", function () { toggle(false); });
   box.addEventListener("keydown", function (e) { if (e.key === "Escape") toggle(false); });
+  input.addEventListener("keydown", function (e) { if (e.key === "Enter" && !e.shiftKey && !e.isComposing) { e.preventDefault(); box.querySelector("#kc-send").click(); } });
+  box.querySelector("#kc-copy").addEventListener("click", function () {
+    var b = this, text = history.map(function (m) { return (m.role === "user" ? "אני: " : "סבא ג'פטו: ") + m.content; }).join("\n\n");
+    if (!text) return;
+    navigator.clipboard.writeText(text).then(function () { b.textContent = "הועתק"; setTimeout(function () { b.textContent = "העתקה"; }, 2000); });
+  });
+  box.querySelector("#kc-clear").addEventListener("click", function () {
+    if (busy || !window.confirm("למחוק את כל השיחה מהמכשיר הזה?")) return;
+    history = []; save(); log.textContent = ""; greet();
+  });
   box.querySelector("#kc-form").addEventListener("submit", async function (e) {
     e.preventDefault();
     var q = input.value.trim(); if (!q || busy) return;
     busy = true; input.value = ""; add(q, true); history.push({ role: "user", content: q });
     var el = add("כותב…"), answer = "";
     try {
-      var r = await fetch(API, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ messages: history.slice(-11) }) });
+      var r = await fetch(API, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ messages: history.slice(-159) }) });
       if (!r.ok || !r.body) throw new Error(r.status);
       var reader = r.body.getReader(), dec = new TextDecoder();
       for (;;) { var c = await reader.read(); if (c.done) break; answer += dec.decode(c.value, { stream: true }); render(el, answer); log.scrollTop = log.scrollHeight; }
       if (!answer) throw new Error("empty");
-      history.push({ role: "assistant", content: answer });
+      history.push({ role: "assistant", content: answer }); save();
     } catch (err) {
       history.pop();
       render(el, "לא הצלחתי לענות כרגע. אפשר לפנות לקובי בוואטסאפ: https://wa.me/972524443503");
