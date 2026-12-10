@@ -92,3 +92,5 @@
 .v2 #kc-btn,.v2 .kc-wa{transition:opacity .2s}
 .v2 #updBox#updBox input:focus{outline:3px solid #f3a21c!important;outline-offset:1px}
 .v2 #updBox#updBox input{font-size:16px!important}
+.v2 .hero h1 .h1-k{display:block;margin-top:14px;font:700 1.15rem/1.5 var(--head,Heebo),sans-serif;color:var(--sun-deep)}
+.v2 .more{margin:30px 0 0;text-align:center;color:var(--muted);line-height:2}.v2 .more a{color:var(--navy);font-weight:700;white-space:nowrap}
