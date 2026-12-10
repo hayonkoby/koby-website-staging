@@ -29,6 +29,7 @@
     + ".kc-m{max-width:85%;margin:0 0 8px;margin-left:auto;padding:8px 12px;border-radius:12px;white-space:pre-wrap;overflow-wrap:anywhere;background:#fff}.kc-u{background:#f3a21c;margin-left:0;margin-right:auto}.kc-m a{color:#14508c}"
     + "#kc-form{display:flex;gap:6px;padding:8px;margin:0;border-top:1px solid #dde6f0}#kc-in{resize:none;flex:1;min-width:0;border:1px solid #c5d3e3;border-radius:8px;padding:9px 10px;font:inherit;font-size:16px}#kc-send{border:0;border-radius:8px;background:#f3a21c;color:#0d2a4d;font:700 .95rem Rubik,sans-serif;padding:0 14px;cursor:pointer}"
     + "#kc-copy,#kc-clear{background:none;border:1px solid rgba(255,255,255,.45);border-radius:6px;color:#fff;font:inherit;font-size:.72rem;font-weight:400;cursor:pointer;padding:3px 7px}"
+    + ".kc-chip{align-self:flex-start;background:#fff;border:1px solid #0d2a4d;color:#0d2a4d;border-radius:999px;font:inherit;font-weight:700;padding:8px 16px;margin-top:8px;cursor:pointer}"
     + "#kc-note{padding:0 10px 8px;font-size:.7rem;color:#5b6b80;text-align:center}"
     + "@media (max-width:600px){#kc-btn.kc-mini span{display:none}#kc-box{left:8px;right:8px;width:auto;max-width:none;bottom:8px;height:calc(100vh - 16px);height:calc(100dvh - 16px)}#kc-btn svg{width:58px;height:58px}#kc-btn span{max-width:140px;font-size:.76rem}}"
     + "@media (prefers-reduced-motion:reduce){#kc-btn svg{transition:none}}@media print{#kc-btn,#kc-box{display:none}}";
@@ -65,7 +66,12 @@
   function greet() {
     add("שלום, אני סבא ג'פטו, העוזר המלאכותי של קובי חיון. קובי לימד אותי לחשוב כמוהו.\n\nכל מה שתכתבו לי דיסקרטי: קובי לא רואה את זה.\n\nאפשר לקבל ממני הכוונה: להבין איזה שירות, סדנה או הרצאה מתאימים לכם, ולמצוא מידע באתר, כמו מועדים, מחירים ודרכי יצירת קשר.\n\nואפשר גם לקבל טעימה מאימון אישי או עסקי בשיטה של קובי. פשוט כתבו לי \"אני רוצה טעימה מאימון\", או ספרו מה מעסיק אתכם.\n\nאז במה אוכל לעזור?");
     history.forEach(function (m) { add(m.content, m.role === "user"); });
-    if (!history.length) log.scrollTop = 0;
+    if (!history.length) {
+      var chip = document.createElement("button");
+      chip.type = "button"; chip.className = "kc-chip"; chip.textContent = "עזרו לי לבחור סדנה";
+      chip.onclick = function () { if (busy) return; chip.remove(); input.value = "עזרו לי לבחור סדנה"; box.querySelector("#kc-send").click(); };
+      log.appendChild(chip); log.scrollTop = 0;
+    }
   }
   function toggle(open) {
     box.hidden = !open; btn.setAttribute("aria-expanded", String(open));
