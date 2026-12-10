@@ -79,3 +79,4 @@
 .v2 .contact .upd h2{font-family:var(--head,inherit);font-size:1.15rem;max-width:none;text-align:center;margin:0}
 .v2 .contact .upd{grid-template-columns:1fr;row-gap:10px;padding:18px}
 .v2 .group-h{margin-top:44px;padding-bottom:10px;border-bottom:2px solid var(--navy-deep)}
+@media (max-width:620px){.v2 #workshops .cards-grid{grid-template-columns:1fr}.v2 .contact .upd{padding:14px 10px}.v2 .contact .upd .upd-box{display:block;width:100%}}
