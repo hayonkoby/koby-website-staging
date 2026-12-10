@@ -227,6 +227,12 @@
 .proof{list-style:none;margin:36px 0 0;padding:18px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;border-block:1px solid #cfdced;text-align:center;color:#5A6B7E;font-size:.92rem}
 .proof b{display:block;color:#0D2C4D;font:800 1.35rem/1.3 Rubik,Heebo,sans-serif}
 @media (max-width:700px){.proof{grid-template-columns:1fr 1fr}.proof b{font-size:1.15rem}}
+.feat{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.feat a{display:flex;flex-direction:column;justify-content:space-between;gap:6px;padding:12px;background:#fff;border:1px solid #cfdced;border-top:4px solid #F2A31B;border-radius:12px;text-decoration:none;color:#0D2C4D;line-height:1.35}
+.feat a:hover,.feat a:focus-visible{border-color:#174A7C;border-top-color:#F2A31B}
+.feat b{font:700 .98rem/1.35 Rubik,Heebo,sans-serif}
+.feat span{font-size:.85rem;font-weight:700;color:#174A7C}
+@media (max-width:600px){.feat{grid-template-columns:1fr;gap:8px}.feat a{flex-direction:row;align-items:center;border-top-width:1px;border-inline-start:4px solid #F2A31B}}
 .contact .upd{position:relative;z-index:0;isolation:isolate;margin:28px auto 0;max-width:900px;border:1px solid rgba(255,255,255,.35)}
 .contact .upd h2{margin-bottom:0;scroll-margin-top:90px}
 .upd-link{display:block;width:fit-content;margin:10px auto 0;padding:8px 18px;border:1px solid #0d2a4d;border-radius:10px;text-align:center;font-size:.9rem;font-weight:700;color:#0d2a4d;text-decoration:none}
@@ -264,6 +270,11 @@
           <a class="btn btn-sun" href="https://calendly.com/hayonkoby/meetmefaceorzoom" target="_blank" rel="noopener">לשיחת היכרות</a>
           <a class="btn btn-ghost" href="#coaching">לאימון ולליווי העסקי</a>
         </div>
+        <nav class="feat" aria-label="סדנאות מובילות">
+          <a href="workshops/linkedin-for-business.html"><b>לינקדאין לעסקים</b><span>לפרטים ←</span></a>
+          <a href="workshops/ai-foundations.html"><b>יסודות הבינה המלאכותית</b><span>לפרטים ←</span></a>
+          <a href="workshops/claude-code-for-business.html"><b>קלוד קוד לעסקים</b><span>לפרטים ←</span></a>
+        </nav>
       </div>
       <div class="portrait-wrap">
         <img class="portrait" src="images/koby.jpg" alt="קובי חיון" width="360" height="360">
