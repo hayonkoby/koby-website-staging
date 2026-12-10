@@ -85,3 +85,4 @@
 .v2 .joint{max-width:none}
 .v2 .signs li{font-size:1.15rem}
 .v2 .family{margin:34px 0 30px}.v2 .family img{display:block;width:100%;height:auto;border-radius:6px}.v2 .family figcaption{margin-top:14px;font:700 1.4rem/1.5 var(--serif);color:var(--navy-deep)}
+.v2 .about .family img{width:100%;height:auto;max-width:640px;margin:0 auto;aspect-ratio:auto;object-fit:contain;box-shadow:none;border:0}
