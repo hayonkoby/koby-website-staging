@@ -53,3 +53,11 @@
   }
   if (document.body) add(); else document.addEventListener('DOMContentLoaded', add);
 })();
+
+/* צ'אט עם העוזר המלאכותי: נטען בכל עמוד שטוען את הקובץ הזה */
+(function () {
+  var s = document.createElement('script');
+  s.src = '/js/chat.js';
+  s.defer = true;
+  document.body.appendChild(s);
+})();
