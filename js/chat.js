@@ -22,7 +22,7 @@
   var css = "#kc-btn{position:fixed;left:14px;bottom:calc(86px + env(safe-area-inset-bottom,0px));z-index:56;display:flex;align-items:center;gap:8px;direction:ltr;border:0;background:none;padding:0;cursor:pointer;font:700 .88rem/1.3 Rubik,Heebo,sans-serif}"
     + "#kc-btn.kc-up{bottom:calc(166px + env(safe-area-inset-bottom,0px))}#kc-btn[aria-expanded=true]{display:none}"
     + "#kc-btn svg{width:66px;height:66px;flex:none;border-radius:50%;border:3px solid #f3a21c;box-shadow:0 6px 18px rgba(0,0,0,.28);transition:transform .2s}#kc-btn:hover svg{transform:scale(1.07)}"
-    + "#kc-btn span{direction:rtl;max-width:170px;text-align:right;background:#0d2a4d;color:#fff;padding:7px 12px;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.22)}#kc-btn:focus-visible{outline:3px solid #f3a21c;outline-offset:3px;border-radius:30px}"
+    + "#kc-btn span{direction:rtl;max-width:170px;text-align:right;background:#0d2a4d;color:#fff;padding:7px 12px;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.22)}#kc-btn span small{display:block;font-size:.74em;font-weight:400;opacity:.85}#kc-btn:focus-visible{outline:3px solid #f3a21c;outline-offset:3px;border-radius:30px}"
     + "#kc-box{position:fixed;left:16px;bottom:16px;z-index:10000;width:370px;max-width:calc(100vw - 32px);height:min(560px,calc(100vh - 32px));display:flex;flex-direction:column;background:#fff;border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.28);overflow:hidden;direction:rtl;text-align:right;font:400 .95rem/1.5 Heebo,Assistant,sans-serif;color:#0d2a4d}"
     + "#kc-box[hidden]{display:none}#kc-head{display:flex;align-items:center;gap:10px;padding:10px 12px;background:#0d2a4d;color:#fff;font-weight:700;line-height:1.35}#kc-head svg{width:46px;height:46px;flex:none;border-radius:50%;border:2px solid #f3a21c}#kc-head span{flex:1}#kc-head small{display:block;font-weight:400;font-size:.75rem;opacity:.85}"
     + "#kc-x{background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer;padding:4px 8px}#kc-log{flex:1;overflow-y:auto;padding:12px;background:#eef4fb}"
@@ -34,7 +34,7 @@
     + "@media (prefers-reduced-motion:reduce){#kc-btn svg{transition:none}}@media print{#kc-btn,#kc-box{display:none}}";
   var style = document.createElement("style"); style.textContent = css; document.head.appendChild(style);
   var btn = document.createElement("button");
-  btn.id = "kc-btn"; btn.type = "button"; btn.innerHTML = FACE + "<span>" + TITLE + "</span>"; btn.setAttribute("aria-label", TITLE);
+  btn.id = "kc-btn"; btn.type = "button"; btn.innerHTML = FACE + "<span>לשיחה עם סבא ג'פטו<small>העוזר המלאכותי של קובי</small></span>"; btn.setAttribute("aria-label", "לשיחה עם סבא ג'פטו, העוזר המלאכותי של קובי");
   // בנייד הכיתוב מוצג בכניסה ומתקפל בגלילה הראשונה, כדי לא להסתיר תוכן
   window.addEventListener("scroll", function () { btn.classList.add("kc-mini"); }, { once: true, passive: true }); btn.setAttribute("aria-expanded", "false");
   var box = document.createElement("div");
